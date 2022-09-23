@@ -4,6 +4,6 @@ Chloe- Sprite Artist/Animator
 
 Avenrox- Sprite Artist/Animator
 
-Versalia- UI Designer
+Versalia- UI Design
 
-Bnuyshaaahk- Sound Designer
+Bnuyshaaahk- Sound Design
