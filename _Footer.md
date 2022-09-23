@@ -1,6 +1,6 @@
 [Meet the Team](https://github.com/RichardBlow/Horai/wiki/The-Team)
 
-[Character Directory](https://github.com/RichardBlow/Horai/wiki/Characters)
+[Character Directory & System Mechanics](https://github.com/RichardBlow/Horai/wiki/Characters)
 
 [Team Goals](https://github.com/RichardBlow/Horai/wiki/Team-To-Do-Lists)
 
