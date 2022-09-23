@@ -6,7 +6,8 @@ Practiced and controlled. A woman of the Church. Unbreakable & undefeated in bat
 **Sound:**
 
 **Gameplay & Mechanics:**
-Sonya is a shoto: a well-rounded generalist archetype characterized by strong mid-range control and the holy trinity of special moves: a fireball, an advancing attack, and an invincible reversal (also known as a DP). She uses these tools along with a suite of other powerful call-out tools to dictate the pace of a match & contain her opponent, punishing them heavily for overextending against her.
+
+  Sonya is a shoto: a well-rounded generalist archetype characterized by strong mid-range control and the holy trinity of special moves: a fireball, an advancing attack, and an invincible reversal (also known as a DP). She uses these tools along with a suite of other powerful call-out tools to dictate the pace of a match & contain her opponent, punishing them heavily for overextending against her.
  
 Movelist:
 Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
