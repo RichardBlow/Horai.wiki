@@ -4,6 +4,6 @@
 
 [Team Goals](https://github.com/RichardBlow/Horai/wiki/Team-To-Do-Lists)
 
-[Deprecated Documents](https://github.com/RichardBlow/Horai/wiki/Deprecated-Documents)
-
 [High Concept](https://github.com/RichardBlow/Horai/wiki/High-Concept-&-Reference-Images)
+
+[Deprecated Documents](https://github.com/RichardBlow/Horai/wiki/Deprecated-Documents)
