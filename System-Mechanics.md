@@ -9,7 +9,35 @@ Attack Level | Hitstop | Hitstun | CH hitstun(WIP) | Blockstun
 3 | 14 | 18 | 22 | 14
 4 | 15 | 20 | 24 | 16
 
+CH- Counter hit. Occurs when a player is struck during the startup of their own attack.
+
+Guts- A system of scaling damage reduction that increases the lower a player’s HP becomes.
+An example for a character with 0 guts is below:
 
 HP% | 1 | .9 | .8 | .7 | .6 | .5 | .4 | .3 | .2 | .1
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Scaling | 1 | .95 | .9 | .85 | .8 | .75 | .7 | .65 | .6 | .55
+
+Canceling scheme: Attacks can cancel their recovery into other attacks following this order: heavy>medium>light>special. While you can always go down this order, it is impossible to go back up, or to cancel an attack into itself.
+
+Throw- forward OR back+L. An unblockable, low-reward attack designed to beat blocking.
+
+IB- Instant block. Start blocking 8 frames or less before an attack hits. Negates all pushback.
+
+PB- Push block. Hit attack button 8 frames after blocking an attack. Eats a smidge of meter. Increases pushback.
+
+IPB- Instant push block. Massively increases pushback.
+
+Limit Break- M+H. Instantly renders a player actionable. If done in blockstun, performs an attack. Costs ½ a bar of meter.
+
+Stamina- Resource spent to execute special attacks. Regenerates steadily when not in use.
+
+Super- S+H. An incredibly powerful attack/technique. Costs 1 bar of meter.
+
+Meter- Builds on whiffing shit, getting hit, doing hit… Builds faster the lower life you are. Can be spent on Supers & Limit Breaks. 
+
+Knockback values to store for later:
+.05- Max 4 hits from point blank until the victim is pushed out of reach.
+.075- Three hits!
+.1- Two hits!
+.2- 1 hit.
