@@ -1,1 +1,1 @@
-Welcome to the Horai wiki!
+Shalom! The footer contains our quick references.
