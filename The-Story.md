@@ -1,0 +1,1 @@
+The Immortal caretakers of the mystical Mt. Horai have decided to judge the cultivation of mortals by holding a tournament. The winner will have their wish granted.
