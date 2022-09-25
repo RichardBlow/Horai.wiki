@@ -1,1 +1,1 @@
-Put all our sick shit here
+Put all the cool shit that inspires and guides us here!
