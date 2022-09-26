@@ -4,6 +4,6 @@
 
 [Character Directory & System Mechanics](https://github.com/RichardBlow/Horai/wiki/Character-Directory-&-System-Mechanics)
 
-[Team Goals](https://github.com/RichardBlow/Horai/wiki/Team-To-Do-Lists)
+[The Story](https://github.com/RichardBlow/Horai/wiki/The-Story)
 
 [Deprecated Documents](https://github.com/RichardBlow/Horai/wiki/Deprecated-Documents)
