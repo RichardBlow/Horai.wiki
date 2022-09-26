@@ -1,6 +1,17 @@
 What the game screen looks like (as of 9/25/22)
 ![image](https://user-images.githubusercontent.com/111552509/192187813-e821984d-51bf-48de-a8cf-e43333d573c4.png)
 
+Game elements on display, from top to bottom:
+Green bar- Health! When it goes to zero, that player loses and their opponent wins the round.
+The Clock- Placed between the players' health bars. When it reaches zero, the player with the most health wins the round.
+Pink bar- Stamina! Resource spent to execute special attacks. Regenerates steadily when not in use.
+Bottom Bar- Super meter. Spent on Super moves & Limit Breaks (detailed below).   Builds on whiffing shit, getting hit, doing hit… Builds faster the lower life you are.
+
+Limit Break- M+H. Instantly renders a player actionable. If done in blockstun, performs an attack. Costs ½ a bar of meter.
+
+Super- An incredibly powerful attack/technique. Costs 1 bar of meter. Executed by pressing the Special & Heavy buttons simultaneously. Speaking of...
+
+[Explain control scheme here]
 
 Attack level-
 Determines hitstop (a moment where the game freezes motion to emphasize a hit) and hitstun/blockstun (how long a struck player is inactionable) for an attack. 
@@ -31,14 +42,6 @@ IB- Instant block. Start blocking 8 frames or less before an attack hits. Negate
 PB- Push block. Hit attack button 8 frames after blocking an attack. Eats a smidge of meter. Increases pushback.
 
 IPB- Instant push block. Massively increases pushback.
-
-Limit Break- M+H. Instantly renders a player actionable. If done in blockstun, performs an attack. Costs ½ a bar of meter.
-
-Stamina- Resource spent to execute special attacks. Regenerates steadily when not in use.
-
-Super- S+H. An incredibly powerful attack/technique. Costs 1 bar of meter.
-
-Meter- Builds on whiffing shit, getting hit, doing hit… Builds faster the lower life you are. Can be spent on Supers & Limit Breaks. 
 
 Knockback values to store for later:
 .05- Max 4 hits from point blank until the victim is pushed out of reach.
