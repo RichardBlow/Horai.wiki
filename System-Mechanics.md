@@ -1,3 +1,7 @@
+What the game screen looks like (as of 9/25/22)
+![image](https://user-images.githubusercontent.com/111552509/192187813-e821984d-51bf-48de-a8cf-e43333d573c4.png)
+
+
 Attack level-
 Determines hitstop (a moment where the game freezes motion to emphasize a hit) and hitstun/blockstun (how long a struck player is inactionable) for an attack. 
 
