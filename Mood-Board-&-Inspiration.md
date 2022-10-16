@@ -3,4 +3,4 @@ Put all the cool shit that inspires and guides us here!
 
 ![Versa m00dboard](https://media.discordapp.net/attachments/1023714364454354984/1026647332416143450/Moobo_01.png?width=1014&height=676)
 
-![Crystal Moodboard!](https://pin.it/4namcVD)
+[Crystal moodboard!](https://pin.it/4namcVD)
