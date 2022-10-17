@@ -5,3 +5,5 @@ Links to each character page in the game go here.
 Character List:
 
 [Sonya](https://github.com/RichardBlow/Horai/wiki/Sonya:-The-Dragon-Knight)
+
+[Aimi](https://github.com/RichardBlow/Horai/wiki/Aimi:-The-Lovesick-Monk)
