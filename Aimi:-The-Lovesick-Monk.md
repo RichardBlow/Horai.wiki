@@ -27,7 +27,7 @@ jM | (HIGH) Cross-Up baybee | 8/6/8 | 2/-2 | ½
 jH | (HIGH) For Juggling. Millia jD | 9/6/12 | 2/-6 | ⅓ smol launch
 5S (Hold OK) | Deep Breath… Gives guard point if completed. You can feather it to make the recovery of *anything* 8 frames. | 14/0/8 | n/a | N/A
 4S (AIr OK?!) | (THROW) Command Throw. Same side. | 12/4/20 | n/a | Wallbounce
-2S (S) | Low-ish profile command Dash. Jump & Special Cancellable. Inputting S again performs a followup attack. The followup whiffs on crouchers. | 0/0/40 / (Followup)6/6/12 | 4/-4 | 2 \| ch wallbounce
+2S (S) | Low-ish profile command Dash. Jump & Special Cancellable. Inputting S again performs a followup attack. The followup whiffs on crouchers. | 0/0/40 / 6/6/12 | 4/-4 | 2 \| ch wallbounce
 6S (AIR OK!!) | (MID) Rising DP. | 9/9/30 | 4/-22 | ½ \| launch/KD
 Super | A powerful divekick named… | 5/Until Landing/6 | 1/~+10… Ish? | ⅓\| ground bounce
 
