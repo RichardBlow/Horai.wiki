@@ -1,0 +1,34 @@
+**Narrative**
+
+**Art**
+
+**Sound**
+
+**Mechanics**
+
+Zahak is Horai's grappler. A slow, bulky archetype who trades mobility for devastating attack power. From the ground up, Zahak is designed to inspire fear. With the highest health & damage potential in the game, gambling with Zahak is a great way to die. His monstrously damaging command grab means that blocking is no longer a safe option for his victims. Should they be predictable in their attempts to escape his grasp, Zahak's potent callout tools will quickly spell their doom. However, he pays dearly for this power. He is the slowest character in the game, and what movement tools he does have are extremely punishable and require hard reads to be effective. This combined with his enormous hurtbox make it extremely easy to box him out. Zahak players will need a strong sense of their opponents' mental state and strong predictive skills to find success.
+
+Movelist:
+
+Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | pushback/launch
+-- | -- | -- | -- | --
+5L | (MID) Mediocre Jab. Good anti-air hitbox though. | 6/2/5 | 0/+1 |  
+2L | (LOW) Crouching Abare | 5/1/6 | 0/+1 |  
+5M | (MID) Chonky Poke | 14/4/12 | 2/-6 |  
+2M | (LOW) Set the snakes on ‘em! Vacuums on hit. | 10/2/12 | 2/-2 |  
+Sweep (3M) | (LOW) Big and active. | 10/8/10 | 3/-4 |  
+5H | (MID) Nago 6K. Goodness help you. | 6/6/6 | 4/+4 | ¼ \| air groundbounce.
+6H | (MID) Time to wallbounce a fool. Vicious advancing backhand. |   |   |  
+2H | (MID) Snakes: yeet them in the air! | 9/6/12 | 2/-6 | ¼\|launcher
+jL | (High) Snakey Bite! Fast air to air. | 6/3/6 | 1 | ¼
+jM | (High) Crossup body splash. | 12/6/9 | 2 | ½
+jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
+5S | (MID) Zahak advances while breathing an absurdly advantageous torrent of poison. | 21/12/3 | 4/~+13 | ¼
+2S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to cancel the overhead. | 21/6/6OR21/0/0 | 0/-4 | ½
+6S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward and land w/ a hitbox. Highly punishable on block. | THROW-6/12/0LAND- 0/8/14 | 1/-12 | ½ \| Ch ground bounce.
+4S | (THROW) Devastating command grab. | 4/4/24 (whiff) | lmao | Hard knockdown
+Super | Baku in Fireball Form. Knocks down & seals jumps & backdashes. | 12/0/4 | 0 | Hard knockdown
+
+</div><!--EndFragment-->
+</body>
+</html>
