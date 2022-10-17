@@ -7,3 +7,7 @@ Character List:
 [Sonya](https://github.com/RichardBlow/Horai/wiki/Sonya:-The-Dragon-Knight)
 
 [Aimi](https://github.com/RichardBlow/Horai/wiki/Aimi:-The-Lovesick-Monk)
+
+[Zahak](https://github.com/RichardBlow/Horai/wiki/Zahak:-The-Cursed-King)
+
+[Khakestar](https://github.com/RichardBlow/Horai/wiki/Khakestar:-The-Cocky-Firedancer)
