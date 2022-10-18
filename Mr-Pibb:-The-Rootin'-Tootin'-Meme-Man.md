@@ -32,7 +32,7 @@ jL |   |   |   |  
 jM |   |   |   |  
 jH |   |   |   |  
 5S- (Air & Hold OK) | Rapidly spin ur revolvers. Actually makes you slowly ascend like a helicopter if held. When you let go, a bullet flies out in a “random” direction |   |   |  
-4S | A tumbleweed slowly bounces across the stage. His cape billows menacingly. That’s it. That’s the whole move. Doubles the damage of Mr. Pibb’s next attack. |   |   |  
+4S | A tumbleweed slowly bounces across the stage. His cape billows menacingly. That’s it. That’s the whole move. Doubles the damage of Mr. Pibb’s next attack if he is struck during the animation. |   |   |  
 6S (Air OK?!) | Be attacked by a cow from behind, sending you flying forward without a hitbox. The cow has a really good hitbox though! Also it somehow falls like Baiken’s tatami in the air. |   |   |  
 2S | Accidentally drop dynamite behind you, damaging you and sending you flying with a goofy hitbox. The angle is random. The slowest and worst DP ever, until it isn’t. |   |   |  
 Super- Your fucking life ends 200 frames from now | Bad Falcon Punch. The highest damage move in the game. Sends you flying backwards | 180/0/0 |   |  
