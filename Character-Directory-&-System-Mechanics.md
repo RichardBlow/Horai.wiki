@@ -15,3 +15,5 @@ Character List:
 [Chaaya](https://github.com/RichardBlow/Horai/wiki/Chaaya:-the-Formless-Shadow)
 
 [Mr. Pibb](https://github.com/RichardBlow/Horai/wiki/Mr-Pibb:-The-Rootin'-Tootin'-Meme-Man)
+
+Stretch goals DLC:
