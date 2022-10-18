@@ -1,10 +1,13 @@
 **Narrative** 
+
 Why the fuck is a cowboy here? Who the fuck is Daisy Duke?
 
 **Art** 
+
 la creatura
 
 **Sound** 
+
 fucked
 
 **Mechanics**
