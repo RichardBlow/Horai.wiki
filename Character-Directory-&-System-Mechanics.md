@@ -11,3 +11,7 @@ Character List:
 [Zahak](https://github.com/RichardBlow/Horai/wiki/Zahak:-The-Cursed-King)
 
 [Khakestar](https://github.com/RichardBlow/Horai/wiki/Khakestar:-The-Cocky-Firedancer)
+
+[Chaaya](https://github.com/RichardBlow/Horai/wiki/Chaaya:-the-Formless-Shadow)
+
+[Mr. Pibb](https://github.com/RichardBlow/Horai/wiki/Mr-Pibb:-The-Rootin'-Tootin'-Meme-Man)
