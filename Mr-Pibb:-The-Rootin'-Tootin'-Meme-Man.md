@@ -1,8 +1,11 @@
-**Narrative** Why the fuck is a cowboy here? Who the fuck is Daisy Duke?
+**Narrative** 
+Why the fuck is a cowboy here? Who the fuck is Daisy Duke?
 
-**Art** la creatura
+**Art** 
+la creatura
 
-**Sound** fucked
+**Sound** 
+fucked
 
 **Mechanics**
 
