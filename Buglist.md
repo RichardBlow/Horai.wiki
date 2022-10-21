@@ -1,4 +1,3 @@
-* Camera check to zoom back in after jumping is borked.
 
 * Specials (and possibly other buttons?) that lift the player off the ground can cancel into themselves/other specials if the input is not consumed, creating very Bad gamefeels. Look into more permanent solution than manually consuming inputs.
 
