@@ -27,7 +27,7 @@ jH | (HIGH) Disjointed multitool. Gio jH. Pops ‘em up. | 15/8/12 | 2 | 1
 4S | (MID) DIRE ECLAT. Wallbouncing multitool. | 6/6/16 | 4/-6 | 2/HKD & Wallbounce
 6S (Air OK) | (High) Low & Throw crushing tatsu. Good for jailing jump-outs. | 20/6/10 | 1/-2 | 1/2\|\|air ground bounce.
 2S (Air OK) | (Mid) It’s a DP! | 9/6/32 | 3/-24 | 1/HKD
-Super | (MID) SACRED EDGE | 11/0/0 | 2/+12 | .5
+Super | (MID) SACRED EDGE | 11/0/0 | 2/+12 | .5/HKD
 
 </div><!--EndFragment-->
 </body>
