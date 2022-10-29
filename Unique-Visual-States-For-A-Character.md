@@ -1,4 +1,5 @@
 Unique states for a character:
+
 1	Standing.
 
 2	Crouching.
