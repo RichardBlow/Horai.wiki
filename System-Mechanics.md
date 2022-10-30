@@ -11,7 +11,7 @@ Pink bar- Stamina! Resource spent to execute special attacks. Regenerates steadi
 
 Bottom Bar- Super meter. Spent on Super moves & Limit Breaks (detailed below).   Builds on whiffing shit, getting hit, doing hit… Builds faster the lower life you are.
 
-Limit Break- M+H. Instantly renders a player actionable. If done in blockstun, performs an attack. If done in _neutral,_ the player will assume a parry stance. Costs ½ a bar of meter.
+Limit Break- Instantly renders a player actionable. If done in blockstun, performs an attack. If done in _neutral,_ the player will assume a parry stance. Costs either 25% or 50% of a player's meter. Performed by pressing the Medium & Heavy buttons simultaneously
 
 Super- An incredibly powerful attack/technique. Costs 1 bar of meter. Executed by pressing the Special & Heavy buttons simultaneously. Speaking of...
 
