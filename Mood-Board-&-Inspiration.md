@@ -1,4 +1,6 @@
 Put all the cool shit that inspires and guides us here!
+
+Richard m00dboard
 ![Richard m00dboard](https://images-ext-1.discordapp.net/external/sYoDbGts5xdsdv0Qs470gixPxMpkQVbtZpuyoMdOCf4/https/cdn.cp.adobe.io/content/2/dcx/9d053375-606d-4add-a73f-99579322fd9f/rendition/preview.jpg/version/1/format/jpg/dimension/width/size/1200?width=676&height=676)
 
 Versa m00dboard
