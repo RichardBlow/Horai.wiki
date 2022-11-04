@@ -7,6 +7,6 @@ Put all the cool shit that inspires and guides us here!
 
 ![Chloe Board!](https://media.discordapp.net/attachments/1023714364454354984/1031782303069896794/mood.PNG?width=728&height=676)
 
-[Final Composite Board](https://cdn.cp.adobe.io/content/2/dcx/74e99b56-780d-4a47-b9d5-d3b8cad7f53a/rendition/preview.jpg/version/5/format/jpg/dimension/width/size/1200)
+![Laura Moodboard starters](https://cdn.discordapp.com/attachments/671685692266381315/1038192363748732999/mood.png)
 
-[Laura Moodboard starters](https://cdn.discordapp.com/attachments/671685692266381315/1038192363748732999/mood.png)
+[Final Composite Board](https://cdn.cp.adobe.io/content/2/dcx/74e99b56-780d-4a47-b9d5-d3b8cad7f53a/rendition/preview.jpg/version/5/format/jpg/dimension/width/size/1200)
