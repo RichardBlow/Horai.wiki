@@ -8,9 +8,8 @@ Versa m00dboard
 
 ![Versa m00dboard](https://media.discordapp.net/attachments/1023714364454354984/1026647332416143450/Moobo_01.png?width=1014&height=676)
 
-Crystal moodboard
 
-![Crystal moodboard](https://pin.it/4namcVD)
+[Crystal moodboard](https://pin.it/4namcVD)
 
 Chloe Board
 
