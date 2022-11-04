@@ -4,7 +4,7 @@ Chloe- Sprite Artist
 
 Avenrox- Sprite Artist
 
-Laura- Sprite Artist
+Laura- Art Manager & Sprite Artst
 
 Adrian- Sprite Artist
 
