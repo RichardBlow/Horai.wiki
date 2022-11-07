@@ -1,7 +1,8 @@
 **Narrative:**
-Practiced and controlled. A woman of the Church. Unbreakable & undefeated in battle… And a bearer of terrible regret. She sacrificed her right arm and the woman she loved to the edicts of her faith. Now she ascends Mt. Horai to rekindle that flame.
+Practiced and controlled. A woman of the Byzantine Orthodox Church. Unbreakable & undefeated in battle… And a bearer of terrible regret. She sacrificed her right arm and the woman she loved to the edicts of her faith. Now she ascends Mt. Horai to rekindle that flame.
 
 **Visuals:**
+
 
 **Sound:**
 
