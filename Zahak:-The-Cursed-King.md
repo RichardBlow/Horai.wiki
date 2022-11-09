@@ -1,4 +1,5 @@
 **Narrative**
+It was fate following his defeat to be sealed beneath Mt. Damavand for all eternity, yet after untold eons, the demon king Zahak has broken free of his bindings and returned upon the world. Now he carves a bloody path East as he seeks to raise an army and reclaim his throne. On his warpath to Mt. Horai, he murdered Aimi's father and dealt her brother a debilitating wound. Yet unbeknownst to all, his wish is to be rid of the dark power he wields.
 
 **Art**
 
