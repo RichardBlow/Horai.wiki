@@ -18,7 +18,7 @@ Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | 
 3L | (HIGH) Airborne overhead. | 20/2/8 | 0/-2 | ⅓
 2L | (LOW) Fast Low. Welcome to high/low Hell. | 5/2/5 | 0/+1 | .¼
 5M | (MID) Standard poke. Modest disjoint and decent range. | 9/3/15 | 1/-8 | ½
-Sweep (3M) | (LOW) Beeg double hitting sweep | 12/3(3)3/12 | 1/-4 | ¼ \| Hard knockdown
+3M | (LOW) Beeg double hitting sweep | 12/3(3)3/12 | 1/-4 | ¼ \| Hard knockdown
 2M | (LOW) Looooow profile poke | 10/2/10 | 0/-4 | ½
 5H | (MID) Crank those plus frames! | 6/3/6 | 2/+3 | ¼ \| Float?
 2H | (MID) Mediocre anti-air & launcher | 9/6/18 | 3/-10 | ½ \| launcher
@@ -28,7 +28,7 @@ jM | (HIGH) DIVEKICK. Freezes air momentum. | 18/until landing | 1 | ½ \| air g
 jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 10/6/6 | 2 | ¼
 6S- Spreading Seeds (Air OK) | Toss a seed in an arc. The seed is a single hit projectile. Arc can be influenced by holding up or down. Up to two seeds max can be active at once. | 12/0/20 | 0 | ⅓
 5S- New Life (Air OK) | Causes seeds to explosively sprout into a tree. There’s ur hitbox!The tree can later be clung to… | 3/0/8 | 2/~+4 | ⅓
-Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to the tree until they input a command. Letting go destroys the tree. | lol | lmao |  
+Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to the tree until they let go. Letting go destroys the tree. | lol | lmao |  
 Direction+S- Launch (Cling Only) | (HIGH) Chaaya lunges in target direction. Reuse j2M animation. If no direction is specified, they lunge in the direction of the nearest tree. Jump & attack cancellable at any point. If the button is held down, Chaaya will not cling to trees. | 10/12/14 | 1 | ½
 22- Release | Allows Chaaya to fall from a tree without performing an attack. | 4/0/0 |   |  
 1/2/3S (Air OK) | Spawns 2 trees in different positions depending on which direction was used. No hitboxes, though. | 0/0/28 |   |  
