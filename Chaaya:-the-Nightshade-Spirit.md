@@ -30,7 +30,7 @@ jL | (HIGH) Fast a2a | 6/4/4 | 0 | 1/4
 j2L | (HIGH) Vertical drill. | 16/until landing | 0 | 1/4
 jM | (HIGH) DIVEKICK. Freezes air momentum. | 18/until landing | 1 | ½ \| air ground bounce.
 jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 10/6/6 | 2 | ¼
-6S- Spreading Seeds (Air OK) | Toss a seed in an arc. The seed is a single hit projectile. Arc can be influenced by holding up or down. Up to two seeds max can be active at once. | 12/0/20 | 0 | ⅓
+6S- Nightshade Berry (Air OK) | Toss a seed in an arc. The seed is a single hit projectile. Arc can be influenced by holding up or down. Up to two seeds max can be active at once. Stalls air momentum. | 12/0/20 | 0 | ⅓
 5S- New Life (Air OK) | Causes seeds to explosively sprout into a tree. There’s ur hitbox!The tree can later be clung to… | 3/0/8 | 2/~+4 | ⅓
 Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to the tree until they let go. Letting go destroys the tree. | lol | lmao |  
 Direction+S- Launch (Cling Only) | (HIGH) Chaaya lunges in target direction. Reuse j2M animation. If no direction is specified, they lunge in the direction of the nearest tree. Jump & attack cancellable at any point. If the button is held down, Chaaya will not cling to trees. | 10/12/14 | 1 | ½
