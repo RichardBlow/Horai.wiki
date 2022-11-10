@@ -1,5 +1,5 @@
 **Narrative**
-A yaksha of a river valley that is no longer, Chaaya now seeks a new purpose as a being of flesh and blood.
+A yaksha of a river valley destroyed in Zahak's march east, Chaaya now seeks a new purpose as a being of flesh and blood.
 
 **Art**
 
