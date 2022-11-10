@@ -11,7 +11,7 @@ A yaksha of a river valley destroyed in Zahak's march east, Chaaya now seeks a n
 
 **Mechanics**
 
-Chaaya is our pixie: a hyper mobile rushdown character capable of creating extremely ambiguous and difficult to escape offensive situations. This is good for Chaaya, as their paper-thin health total means that a couple mistakes could spell their doom. Players who want to move fast, hit fast, and die fast will like Chaaya.
+Chaaya uses their small frame, incredible speed, and tricky air movement options to dance around the battlefield. Their evasiveness is augmented by their space controlling seed toss, which lays the seeds (gettit?!) of their potentially monstrous offense. Given a knockdown and time to set up their moveset defining trees, Chaaya can engineer a mind melting offensive puzzle for their poor victim to solve on their wake-up. Unfortunately, with great speed and set play comes great fragility. With the lowest effective health in the game, a careless Chaaya will quickly become a dead Chaaya.
 
 <html><body>
 <!--StartFragment--><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" id="docs-internal-guid-314d1d43-7fff-2208-cc12-3c0a4f4bd36e"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Movelist:</span></p><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
