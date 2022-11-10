@@ -17,16 +17,16 @@ Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | p
 2L | (LOW) Crouching Abare | 5/1/6 | 0/+1 |  
 5M | (MID) Chonky Poke | 14/4/12 | 2/-6 |  
 2M | (LOW) Set the snakes on ‘em! Vacuums on hit. | 10/2/12 | 2/-2 |  
-Sweep (3M) | (LOW) Big and active. | 10/8/10 | 3/-4 |  
+Sweep (3M) | (LOW) Big and active. | 10/10/10 | 3/-4 |  
 5H | (MID) Nago 6K. Goodness help you. | 6/6/6 | 4/+4 | ¼ \| air groundbounce.
-6H | (MID) Time to wallbounce a fool. Vicious advancing backhand. |   |   |  
+6H | (MID) Time to wallbounce a fool. Advancing, armored body check. | 18/6/6  | 2/+0  | 1/4 \| wallbounce. 
 2H | (MID) Snakes: yeet them in the air! | 9/6/12 | 2/-6 | ¼\|launcher
 jL | (High) Snakey Bite! Fast air to air. | 6/3/6 | 1 | ¼
 jM | (High) Crossup body splash. | 12/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
-5S | (MID) Zahak advances while breathing an absurdly advantageous torrent of poison. | 21/12/3 | 4/~+13 | ¼
-2S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to cancel the overhead. | 21/6/6OR21/0/0 | 0/-4 | ½
-6S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward and land w/ a hitbox. Highly punishable on block. | THROW-6/12/0LAND- 0/8/14 | 1/-12 | ½ \| Ch ground bounce.
+5S | (MID) Zahak advances while breathing an absurdly advantageous torrent of poison. | 24/12/3 | 4/~+13 | ¼
+2S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to cancel the overhead. | 21/6/6 OR 21/0/0 | 0/-4 | ½
+6S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward and land w/ a hitbox. Highly punishable on block. | THROW-6/12/0 LAND- 0/8/14 | 1/-12 | ½ \| Ch ground bounce.
 4S | (THROW) Devastating command grab. | 4/4/24 (whiff) | lmao | Hard knockdown
 Super | Baku in Fireball Form. Knocks down & seals jumps & backdashes. | 12/0/4 | 0 | Hard knockdown
 
