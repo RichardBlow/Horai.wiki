@@ -1,5 +1,5 @@
 **Narrative**
-
+A Persian acrobat and warrior who fights with the Djinn caged in his chained lantern. He's fighting because gender confirmation surgery hasn't been invented yet and he bets he can get a nice cock as his wish. Note to self: flesh our boi out.
 **Art**
 
 **Sound**
