@@ -24,7 +24,7 @@ Sweep (3M) | (LOW) Big and active. | 10/10/10 | 3/-4 |  
 jL | (High) Snakey Bite! Fast air to air. | 6/3/6 | 1 | ¼
 jM | (High) Crossup body splash. | 12/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
-5S | (MID) Zahak advances while breathing an absurdly advantageous torrent of poison. | 24/12/3 | 4/~+13 | ¼
+5S | (MID) Zahak advances while breathing an absurdly advantageous torrent of poison. | 24/24/3 | 4/~+13 | ¼
 2S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to cancel the overhead. | 21/6/6 OR 21/0/0 | 0/-4 | ½
 6S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward and land w/ a hitbox. Highly punishable on block. | THROW-6/12/0 LAND- 0/8/14 | 1/-12 | ½ \| Ch ground bounce.
 4S | (THROW) Devastating command grab. | 4/4/24 (whiff) | lmao | Hard knockdown
