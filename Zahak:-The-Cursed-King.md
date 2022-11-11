@@ -13,7 +13,7 @@ Movelist:
 
 Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | pushback/launch
 -- | -- | -- | -- | --
-5L | (MID) Mediocre Jab. Good anti-air hitbox though. | 6/2/5 | 0/+1 |  
+5L | (MID) Mediocre Jab. Good anti-air hitbox though. | 6/2/4 | 0/+2 |  
 2L | (LOW) Crouching Abare | 5/1/6 | 0/+1 |  
 5M | (MID) Chonky Poke | 14/4/12 | 2/-6 |  
 2M | (LOW) Set the snakes on ‘em! Vacuums on hit. | 10/2/12 | 2/-2 |  
