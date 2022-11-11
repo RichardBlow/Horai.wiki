@@ -1,7 +1,9 @@
 **Narrative:**
+
 Practiced and controlled. A woman of the Byzantine Orthodox Church. Unbreakable & undefeated in battle… And a bearer of terrible regret. She sacrificed her right arm and the woman she loved to the edicts of her faith. Now she ascends Mt. Horai to rekindle that flame.
 
 **Visuals:**
+
 Sonya fights with an arming sword reminiscent of a jian. Her left arm is burnt to a crisp, and she uses it and the amulet around her neck to evoke her fire magic. The amulet, of course, was a gift from her lover. Perhaps we can draw some visual parallels between robes/vestments and a hanfu? Her visuals should primarily communicate poise and grace. Her fire-enhanced specials, however, can allow some recklessness to bleed in. 
 
 **Sound:**
