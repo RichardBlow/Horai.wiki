@@ -1,6 +1,5 @@
 **Narrative**
-A yaksha of a river valley destroyed in Zahak's march east, Chaaya now seeks a new purpose as a being of flesh and blood.
-
+A yaksha of a river valley destroyed in Zahak's march east, Chaaya now ascends Mt. Horai in search of purpose.
 **Art**
 
 [Ey its them seeds!](https://cdn.discordapp.com/attachments/1023711539150204994/1038949789536100463/IMG_20221106_145409825_HDR.jpg)
