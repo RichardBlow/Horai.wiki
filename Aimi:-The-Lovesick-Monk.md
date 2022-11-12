@@ -20,7 +20,7 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 5M | (MID) Spinning back kick. | 12/3/18 | 3/-8 (+2 w/ breath cancel) | ½
 2M | (LOW) Relatively quick leg sweep. | 9/3/15 | 1/-8 (-1) | ⅓
 3M | (LOW) POWER SLIDE. Low profile | 12/6/18 | 2/-14 (-2) | ½ \| Knockdown.
-5H | (MID) Rising Knee. | 6/6/6 | 3/+4 | ⅓ \| Mini launcher
+5H | (MID) Rising Knee. | 6/6/6 | 4/+4 | ⅓ \| Mini launcher
 6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2 | ½ \| ch wallbounce
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 2/-3(-1) | ½\| Wallbounce
 2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/20 | 2/-16 (-4 w/ breath cancel) | ⅓\| Launcher
@@ -31,5 +31,5 @@ jH | (HIGH) For Juggling. Millia jD | 9/6/12 | 2/-6 | ⅓ smol launch
 4S (AIr OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
 2S (S) | Low-ish profile command Dash. Jump & Special Cancellable. Inputting S again performs a butterfly kick. | 0/0/40 / 6/6/12 | 4/-4 | 2 \| ch wallbounce
 6S (AIR OK!!) | (MID) Rising corkscrew kick. | 9/9/30 | 4/-22 | ½ \| launch/KD
-Super | A powerful divekick named… | 5/Until Landing/6 | 1/~+10… Ish? | ⅓\| ground bounce
+Super | (High) A powerful divekick named… | 5/Until Landing/6 | 1/~+10… Ish? | ⅓\| ground bounce
 
