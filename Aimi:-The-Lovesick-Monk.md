@@ -1,4 +1,5 @@
 **Narrative**
+
 A child qigong prodigy and daughter of a great Western general, Ai's life was shattered when Zahak invaded China. In the ensuing battle, her father was killed and her brother gravely wounded. Worse yet, her powerful qi caught Zahak's eye. Whether it be for their protection or as punishment for their failure, the siblings were exiled to a Japanese monastery. There, Ai nursed her brother back to health & honed her martial and spiritual abilities to their peak, but she also felt increasingly isolated and lonely. She longed to form a deep connection with someone other than her brother, and by golly does she try. Maybe a little too hard. Despite everything, she still does her best to keep a sunny disposition and is generally a bubbly ball of energy and positivity. Now she sets foot back in China at last as she fights to heal her brother, whether he wants her to or not.
 
 **Art**
