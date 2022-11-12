@@ -1,6 +1,6 @@
 **Narrative** 
 
-Why the fuck is a cowboy here? Who the fuck is Daisy Duke?
+Why the fuck is a cowboy here? Who the fuck is Daisy Duke? Although... Wot if cheeky trickster spirit here to play a practical joke? Perhaps one of the cheekier 8 Immortals sandbagging for fun.
 
 **Art** 
 
@@ -35,7 +35,7 @@ jH | reverb fart attack. sends you up, naturally  |   |   |  
 4S | A tumbleweed slowly bounces across the stage. His cape billows menacingly. That’s it. That’s the whole move. Doubles the damage of Mr. Pibb’s next attack if he is struck during the animation. |   |   |  
 6S (Air OK?!) | He fukkin does the ninja log trick, teleproting backwards, then immediately gets attacked by a cow and gets sent forward without a hitbox. The cow & log have hitboxes though. Also the cow somehow falls like Baiken’s tatami in the air. |   |   |  
 2S | Accidentally drop dynamite behind you, damaging you and sending you flying with a goofy hitbox. The angle is random. The slowest and worst DP ever, until it isn’t. |   |   |  
-Super- Your fucking life ends 200 frames from now | Bad Falcon Punch. The highest damage move in the game. Sends you flying backwards | 180/0/0 |   |  
+Super- Your fucking life ends 200 frames from now | Bad Falcon Punch. Mr Pibb pulls an uncomfortably large gun out of his pants and tries to fire it. It explodes instead, sending him flying backwards and his opponent into the stratosphere.| 180/0/0 |   |  
 
 </div><!--EndFragment-->
 </body>
