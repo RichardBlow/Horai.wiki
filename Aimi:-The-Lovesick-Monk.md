@@ -25,7 +25,7 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 2/-3(-1) | ½\| Wallbounce
 2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/20 | 2/-16 (-4 w/ breath cancel) | ⅓\| Launcher
 jL | (HIGH) Rising a2a | 6/4/4 | 0/+0 | ¼
-jM | (HIGH) Cross-Up baybee | 8/6/8 | 2/-2 | ½
+jM | (HIGH) Cross-Up baybee | 8/6/8 | 1/-2 | ½
 jH | (HIGH) For Juggling. Millia jD | 9/6/12 | 2/-6 | ⅓ smol launch
 5S (Hold OK) | Deep Breath… Gives guard point if completed. You can feather it to make the recovery of *anything* 8 frames. | 14/0/8 | n/a | N/A
 4S (AIr OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
