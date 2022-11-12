@@ -26,7 +26,7 @@ Movelist | Move Description | Startup/Active/Recovery | Attack Level/Frame Advan
 5M | He becomes WIDE |   |   |  
 2M | http://i.imgur.com/xanBSUI.jpg  |   |   |  
 5H | Mr Pibb Face Reveal |   |   |  
-2H | Mr Pibb T-poses to the sky for some reason |   |   |  
+2H | Mr Pibb T-poses and becomes LONG |   |   |  
 Sweep (3M) | He tries to lasso his opponent, but lassos himself and sends himself sliding forward with a hitbox instead. |   |   |  
 jL | more SLAP |   |   |  
 jM |  fucking eye lasers |   |   |  
