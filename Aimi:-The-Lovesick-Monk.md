@@ -15,14 +15,14 @@ Movelist:
 
 Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 -- | -- | -- | -- | --
-5L | (LOW) Low roundhouse kick. | 6/2/4 | 1/+2 | 1/4
+5L | (LOW) Low roundhouse kick. | 6/2/4 | 0/+2 | 1/4
 2L | (MID) Fast jab. | 3/2/5 | 0/+1 | 1/4
 5M | (MID) Spinning back kick. | 12/3/18 | 3/-8 (+2 w/ breath cancel) | ½
 2M | (LOW) Relatively quick leg sweep. | 9/3/15 | 1/-8 (-1) | ⅓
 3M | (LOW) POWER SLIDE. Low profile | 12/6/18 | 2/-14 (-2) | ½ \| Knockdown.
 5H | (MID) Rising Knee. | 6/6/6 | 4/+4 | ⅓ \| Mini launcher
 6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2 | ½ \| ch wallbounce
-6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 2/-3(-1) | ½\| Wallbounce
+6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 0/-4(-2) | ½\| Wallbounce
 2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/20 | 2/-16 (-4 w/ breath cancel) | ⅓\| Launcher
 jL | (HIGH) Quick karate chop | 6/4/4 | 0/+0 | ¼
 jM | (HIGH) Split kick! | 8/6/8 | 1/-2 | ½
