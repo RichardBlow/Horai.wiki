@@ -28,7 +28,7 @@ jL | (HIGH) Quick karate chop | 6/4/4 | 0/+0 | ¼
 jM | (HIGH) Split kick! | 8/6/8 | 1/-2 | ½
 jH | (HIGH) Rising Butterfly Kick | 9/6/12 | 2/-6 | ⅓ smol launch
 5S (Hold OK) | Deep Breath… Gives guard point if completed. You can feather it to make the recovery of *anything* 8 frames. | 14/0/8 | n/a | N/A
-4S (AIr OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
+4S (Air OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
 2S (S) | Low-ish profile command Dash. Jump & Special Cancellable. Inputting S again performs a butterfly kick. | 0/0/40 / 6/6/12 | 4/-4 | 2 \| ch wallbounce
 6S (AIR OK!!) | (MID) Rising corkscrew kick. | 9/9/30 | 4/-22 | ½ \| launch/KD
 Super | (High) A powerful divekick named… | 5/Until Landing/6 | 1/~+10… Ish? | ⅓\| ground bounce
