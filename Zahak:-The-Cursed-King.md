@@ -22,7 +22,7 @@ Sweep (3M) | (LOW) BIG stanky leg. | 10/10/10 | 3/-4 |  
 6H | (MID) Advancing, armored body check. | 18/6/6  | 2/+0  | 1/4 \| wallbounce. 
 2H | (MID) The snakes lash out to launch their victim upward. | 9/6/12 | 2/-6 | ¼\|launcher
 jL | (High) Air snakey bite! | 6/3/6 | 1 | ¼
-jM | (High) Big body splash. | 12/6/9 | 2 | ½
+jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
 5S | (MID) Zahak advances while breathing a torrent of venom. | 24/24/3 | 4/~+13 | ¼
 2S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to cancel the attack. | 21/6/6 OR 21/0/0 | 0/-4 | ½
