@@ -20,7 +20,7 @@ Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | p
 Sweep (3M) | (LOW) BIG stanky leg. | 10/10/10 | 3/-4 |  
 5H | (MID) Forceful standing stomp.| 6/6/6 | 4/+4 | ¼ \| air groundbounce.
 6H | (MID) Advancing, armored lariat. | 18/6/6  | 2/+0  | 1/4 \| wallbounce. 
-2H | (MID) The snakes lash out to launch their victim upward. | 9/6/12 | 2/-6 | ¼\|launcher
+2H | (MID) The snakes lash out to launch their victim upward. | 9/6/12 | 1/-8 | ¼\|launcher
 jL | (High) Air snakey bite! | 6/3/6 | 1 | ¼
 jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
