@@ -34,7 +34,7 @@ jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 10/6/6 | 2 | ¼
 6S- Nightshade Berry (Air OK) | Toss a seed in an arc. The seed is a single hit projectile. Arc can be influenced by holding up or down. Up to two seeds max can be active at once. Stalls air momentum. | 12/0/20 | 0 | ⅓
 5S- New Life (Air OK) | Causes seeds to explosively sprout into a tree. The tree can later be clung to… | 3/0/8 | 2/~+4 | ⅓, float.
 Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to the tree until they let go. Letting go destroys the tree. | lol | lmao |  
-Direction+S- Launch (Cling Only) | (HIGH) Chaaya lunges in target direction. Reuse j2M animation. If no direction is specified, they lunge in the direction of the nearest tree. Jump & attack cancellable at any point. If the button is held down, Chaaya will not cling to trees. | 10/12/14 | 1 | ½
+Direction+S- Launch (Cling Only) | (HIGH) Chaaya lunges in target direction. Reuse jM animation. If no direction is specified, they lunge in the direction of the nearest tree. Jump & attack cancellable at any point. If the button is held down, Chaaya will not cling to trees. | 10/12/14 | 1 | ½
 22- Release | Allows Chaaya to fall from a tree without performing an attack. | 4/0/0 |   |  
 1/2/3S (Air OK) | Spawns 2 trees in different positions depending on which direction was used. No hitboxes, though. | 0/0/28 |   |  
 Super | (THROW) Raging Demon :3 | 11/6/12 (whiff) |   | Hard knockdown
