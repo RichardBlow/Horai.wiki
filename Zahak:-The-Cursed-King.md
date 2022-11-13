@@ -26,7 +26,7 @@ jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
 5S | (MID) Zahak advances while breathing a torrent of venom. | 24/24/3 | 4/~+13 | ¼
 2S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to cancel the attack. | 21/6/6 OR 21/0/0 | 0/-4 | ½
-6S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/9/15 | 1/-14 | ½ \| Ch ground bounce.
+6S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/9/15 | 1/-14 | ½ \| air ground bounce.
 4S | (THROW) Zahak's snakes lift their victim by the throat while Zahak goes to town with his fists & a finishing headbutt. | 4/4/24 (whiff) | lmao | Hard knockdown
 Super | Venom fireball. Knocks down & seals jumps & backdashes for a duration. | 12/0/4 | 0 | Hard knockdown
 
