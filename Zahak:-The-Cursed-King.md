@@ -16,7 +16,7 @@ Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | p
 5L | (MID) Quick snakey bite. | 6/2/4 | 0/+2 |  
 2L | (LOW) Crouching snakey bite. | 5/1/6 | 0/+1 |  
 5M | (MID) Chonky hammer fist. | 14/4/12 | 2/-6 |  
-2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 10/2/10 | 2/+0 |  
+2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 10/2/12 | 2/-2 |  
 Sweep (3M) | (LOW) BIG stanky leg. | 10/10/10 | 3/-4 |  
 5H | (MID) Forceful standing stomp.| 6/6/6 | 4/+4 | ¼ \| air groundbounce.
 6H | (MID) Advancing, armored lariat. | 18/6/6  | 2/+0  | 1/4 \| wallbounce. 
