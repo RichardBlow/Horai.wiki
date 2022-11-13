@@ -19,7 +19,7 @@ Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | p
 2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 10/2/12 | 2/-2 |  
 Sweep (3M) | (LOW) BIG stanky leg. | 10/10/10 | 3/-4 |  
 5H | (MID) Forceful standing stomp.| 6/6/6 | 4/+4 | ¼ \| air groundbounce.
-6H | (MID) Advancing, armored lariat. | 18/6/6  | 2/+0  | 1/4 \| wallbounce. 
+6H | (MID) Advancing, armored lariat. | 18/3/9  | 2/+0  | 1/4 \| wallbounce. 
 2H | (MID) The snakes lash out to launch their victim upward. | 9/6/12 | 1/-8 | ¼\|launcher
 jL | (High) Air snakey bite! | 6/3/6 | 1 | ¼
 jM | (High) Big body splash. | 15/6/9 | 2 | ½
