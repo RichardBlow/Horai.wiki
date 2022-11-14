@@ -1,6 +1,6 @@
 **Narrative**
 
-A Kurdish acrobat and warrior who fights with the Djinn caged in his chained lantern. A friend of Sonya & Katla from a different time, when things were uncomplicated and pure. My man might be the most well-adjusted fighter here. Just loves doing his thing and showing it off. Out of everyone, he's probably the closest to attending for the sake of showing off his cultivation to the Immortals. Of course, there are a couple tiny asterisks there. He's also attending the tournament because gender confirmation surgery hasn't been invented yet and he bets he can get a nice cock as his wish... And as the man who broke Katla out of her prison, he'd rather she not win and do something rash with her wish.
+A Persian acrobat and warrior who fights with the Djinn caged in his chained lantern. A friend of Sonya & Katla from a different time, when things were uncomplicated and pure. My man might be the most well-adjusted fighter here. Just loves doing his thing and showing it off. Out of everyone, he's probably the closest to attending for the sake of showing off his cultivation to the Immortals. Of course, there are a couple tiny asterisks there. He's also attending the tournament because gender confirmation surgery hasn't been invented yet and he bets he can get a nice cock as his wish... And as the man who broke Katla out of her prison, he'd rather she not win and do something rash with her wish.
 
 **Art**
 
