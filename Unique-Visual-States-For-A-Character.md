@@ -14,13 +14,13 @@ Unique states for a character:
 
 7	Jumping. 
 
-8	Airdashing.
+8	Airdashing. (can reuse backdash animation for airdash back)
 
 9	Stand blocking.
 
 10	Crouch blocking.
 
-11	Pushblocking/parrying? (Not 100% necessary)
+11	Pushblocking/parrying (can share animations between them)
 
 12	Being struck but not launched.
 
