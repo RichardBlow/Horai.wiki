@@ -13,11 +13,11 @@ Movelist:
 
 Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | pushback/launch
 -- | -- | -- | -- | --
-5L | (MID) Quick snakey bite. | 6/2/4 | 0/+2 |  
-2L | (LOW) Crouching snakey bite. | 5/1/6 | 0/+1 |  
-5M | (MID) Chonky hammer fist. | 14/4/16 | 1/-12 |  
-2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 10/2/12 | 2/-2 |  
-3M | (LOW) BIG Leg Sweep. | 10/10/14 | 2/-12 |  
+5L | (MID) Quick snakey bite. | 6/2/4 | 0/+2 | ¼ 
+2L | (LOW) Crouching snakey bite. | 5/1/6 | 0/+1 | ¼
+5M | (MID) Chonky hammer fist. | 14/4/16 | 1/-12 | 1/2
+2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 10/2/12 | 2/-2 | -1/3  
+3M | (LOW) BIG Leg Sweep. | 10/10/14 | 1/-14 |  ¼ \| Knockdown.
 5H | (MID) Forceful standing stomp.| 6/6/6 | 4/+4 | ¼ \| air groundbounce.
 6H | (MID) Advancing, armored lariat. | 18/3/9  | 2/+0  | 1/4 \| wallbounce. 
 2H | (MID) The snakes lash out to launch their victim upward. | 9/6/12 | 1/-8 | ¼\|launcher
