@@ -16,7 +16,7 @@ Movelist:
 Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 -- | -- | -- | -- | --
 5L | (LOW) Low roundhouse kick. | 6/2/4 | 0/+2 | 1/4
-2L | (MID) Fast jab. | 3/2/5 | 0/+1 | 1/4
+2L | (MID) Fast jab. | 4/2/5 | 0/+1 | 1/4
 5M | (MID) Spinning back kick. | 12/3/18 | 2/-10 (+4 w/ breath cancel) | ½
 2M | (LOW) Relatively quick leg sweep. | 9/3/15 | 1/-8 (+1) | ⅓
 3M | (LOW) Tall double hitting leg sweep. | 12/3(3)3/16 | 1/-9 (+1) | ½ \| Knockdown.
