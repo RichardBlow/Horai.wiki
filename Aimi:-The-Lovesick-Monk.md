@@ -23,7 +23,7 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 5H | (MID) Rising Knee. | 6/6/6 | 4/+4 | ⅓ \| Mini launcher
 6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2 | ½ \| ch wallbounce
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 0/-4(-2) | ½\| Wallbounce
-2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/20 | 2/-16 (-4 w/ breath cancel) | ⅓\| Launcher
+2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/12 | 2/-8 | ⅓\| Launcher
 jL | (HIGH) Quick karate chop | 6/4/4 | 0/+0 | ¼
 jM | (HIGH) Split kick! | 8/6/8 | 1/-2 | ½
 jH | (HIGH) Rising Butterfly Kick | 9/6/12 | 2/-6 | ⅓ smol launch
