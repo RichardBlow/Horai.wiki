@@ -19,7 +19,7 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 2L | (MID) Fast jab. | 4/2/5 | 0/+1 | 1/4
 5M | (MID) Spinning back kick. | 12/3/18 | 2/-10 (+4 w/ breath cancel) | ½
 2M | (LOW) Relatively quick leg sweep. | 9/3/15 | 1/-8 (+1) | ⅓
-3M | (LOW) Tall double hitting leg sweep. | 12/3(3)3/16 | 1/-9 (+1) | ½ \| Knockdown.
+3M | (LOW) Tall double hitting leg sweep. | 12/3(3)3/15 | 1/-8 (+2) | ½ \| Knockdown.
 5H | (MID) Rising Knee. | 6/6/6 | 4/+4 | ⅓ \| Mini launcher
 6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2 | ½ \| ch wallbounce
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 0/-4(-2) | ½\| Wallbounce
