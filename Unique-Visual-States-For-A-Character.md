@@ -20,7 +20,7 @@ Unique states for a character:
 
 10	Crouch blocking.
 
-11	Pushblocking/parrying (can share animations between them)
+11	Pushblocking/parrying? (Not 100% necessary.)
 
 12	Being struck but not launched.
 
