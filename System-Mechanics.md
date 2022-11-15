@@ -22,7 +22,7 @@ Determines hitstop (a moment where the game freezes motion to emphasize a hit) a
 
 Attack Level | Hitstop | Hitstun | CH hitstun | Blockstun
 -- | -- | -- | -- | --
-0 | 11 | 12 | 16 | 8
+0 | 11 | 12 | 14 | 8
 1 | 12 | 14 | 18 | 10
 2 | 13 | 16 | 20 | 12
 3 | 14 | 18 | 22 | 14
