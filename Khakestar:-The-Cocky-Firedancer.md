@@ -4,7 +4,7 @@ A Persian acrobat and warrior who fights with the Djinn caged in his chained lan
 
 **Art**
 
-I give three words: male belly dancer. Naturally he'll use some colorful fabric as a binder. His lantern should probably look something like a simplified version of [this](https://caravanserai.shop/wp-content/uploads/2020/12/L-C11_Persian-Lantern-Copper-Hanging-Oil-Lamp_1-kom.jpg), with a looong iron chain. His movements should feel acrobatic and flashy. 
+I give three words: male belly dancer. Puffy pants, no shirt, some colorful fabric as a binder. His lantern should probably look something like a simplified version of [this](https://caravanserai.shop/wp-content/uploads/2020/12/L-C11_Persian-Lantern-Copper-Hanging-Oil-Lamp_1-kom.jpg), with a looong iron chain. His movements should feel acrobatic and flashy. 
 
 **Sound**
 
