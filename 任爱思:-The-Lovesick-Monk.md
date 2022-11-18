@@ -4,7 +4,7 @@ A child qigong prodigy and daughter of a great Western general, Ai's life was sh
 
 **Art**
 
-The fuck is a weapon? Aimi fights with her hands and feet (especially her feet) using [Changquan](https://en.wikipedia.org/wiki/Changquan). 
+The fuck is a weapon? Aimei fights with her hands and feet (especially her feet) using [Changquan](https://en.wikipedia.org/wiki/Changquan). 
 
 **Sound**
 
