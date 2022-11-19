@@ -12,7 +12,7 @@ A yaksha of a river valley destroyed in Zahak's march east, Chaaya now ascends M
 
 **Mechanics**
 
-Chaaya uses their small frame, incredible speed, and tricky air movement options to dance around the battlefield. Their evasiveness is augmented by their space controlling seed toss, which lays the seeds (gettit?!) of their potentially monstrous offense. Given a knockdown and time to set up their moveset defining trees, Chaaya can engineer a mind melting offensive puzzle for their poor victim to solve on their wake-up. Unfortunately, with great speed and set play comes great fragility. With the lowest effective health in the game, a careless Chaaya will quickly become a dead Chaaya.
+Tricky, evasive, and living on a knife's edge. This is how it feels to play Chaaya. Their space controlling projectile, high speed, and massive array of mobility tools make them difficult to catch, and their paper thin life total means their player cannot afford to make a mistake. However, once they are able to set up their trees and score a knockdown, Chaaya players are rewarded with unparalleled mixup capability. A character for high APM lab monsters.
 
 <html><body>
 <!--StartFragment--><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" id="docs-internal-guid-314d1d43-7fff-2208-cc12-3c0a4f4bd36e"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Movelist:</span></p><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
@@ -22,9 +22,9 @@ Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | 
 5L | (MID) Privileged Jab | 4/1/6 | 0/+1 | ¼
 3L | (HIGH) Airborne overhead. | 20/2/8 | 0/-2 | ⅓
 2L | (LOW) Fast Low. Welcome to high/low Hell. | 5/2/5 | 0/+1 | .¼
-5M | (MID) Fast poke. No disjoint tho. | 9/3/15 | 1/-8 | ½
+5M | (MID) Fast poke. | 9/3/15 | 1/-8 | ½
 3M | (LOW) POWER SLIDE. Low... Ish profile.| 12/6/18 | 1/-14 | ¼ \| Hard knockdown
-2M | (LOW) Looooow profile poke | 10/2/14 | 1/-6 | ½
+2M | (LOW) Lower risk low profile. | 10/2/14 | 1/-6 | ½
 5H | (MID) Crank those plus frames! | 6/3/6 | 2/+3 | ¼ \| Float?
 2H | (MID) Mediocre anti-air & launcher | 9/6/18 | 3/-10 | ½ \| launcher
 jL | (HIGH) Fast a2a | 6/4/4 | 0 | 1/4
