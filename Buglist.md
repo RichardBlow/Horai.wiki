@@ -3,4 +3,4 @@
 
 * It is possible for smaller characters to clip into Zahak's collision box and be dragged around by him. He can also engineer this scenario by superjumping on top of you in the corner.
  
-* Zahak 6S followup will sometimes just... Not come out.
+* Zahak 6S followup won't come out if his opponent is scooped while they are falling. Investigate.
