@@ -21,7 +21,7 @@ Movelist.
 
 Khakestar | Description | Startup/Active/Recovery | Attack Lvl/Frame advantage | Pushback
 -- | -- | -- | -- | --
-5L | (MID) Quick, slightly advancing horizontal lantern whip. | 6/2/8 | 1/+0 | ½
+5L | (MID) Quick, slightly retreating horizontal lantern whip. | 6/2/8 | 1/+0 | ½
 2L | (LOW) LOOOW profile leg sweep | 5/2/4 | 0/+2 | ¼
 5M | (MID) Looong Lantern Whip! Vulnerable to low profiles. Fear the dead zone | 14/6/16 | 1/-12 | 1
 Sweep (3M) | (LOW) Airborne sweep! | 10/4/12 | 2/-4 | ⅓ \| Knockdown.
