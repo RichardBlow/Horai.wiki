@@ -11,3 +11,7 @@ I give three words: male belly dancer. Puffy pants, no shirt, some colorful fabr
 **Mechanics**
 
 Khakestar is our zoner: an archetype defined by long range & oppressive neutral. Khakestar is in his happy place when you're both on opposite sides of the screen and he's harassing you down with his gigantic lantern whips. Given enough time, he can translate this into an impassable hedge of cinder traps. However, total dominance of long range means extreme vulnerability in close range. Should his opponent work their way past the tip of his lantern and engage in melee, Khakestar lacks strong tools to get them off of him. Khakestar players will need strong predictive abilities to control the space their opponent *will* occupy to see success.
+
+**Cinders:** Some of Khakestar's specials leave behind cinders, little traps that just sit there doing nothing until Khakestar strikes them with his normals or detonates them using other specials. When struck, cinders turn into projectiles that fly in a straight line based on the angle of the attack, and can ricochet off of the floor.
+
+Movelist.
