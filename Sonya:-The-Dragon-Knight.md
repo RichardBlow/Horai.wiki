@@ -20,7 +20,7 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 5M | (MID) Advancing sword thrust. | 12/4/16 | 1/-12 | 1\|\|1
 2M | (LOW) Wide, crouching sword swipe. | 10/2/14 | 1/-8 | 1
 3M | (LOW) Very low profile leg sweep | 12/9/12 | 1/-10 | 1/2\|\|Knockdown
-5H | (MID) Forceful downward sword chop. | 7/6/6 | 3/+2 | 1/3
+5H | (MID) Forceful downward sword chop. | 6/6/6 | 3/+2 | 1/3
 6H | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3,3/9 | 4/+18 | ½\|\|Launch
 2H | (MID) Diagonal sword swipe. Strong anti-air. | 6/9/18 | 2/-14 | 1\|\|Launch.
 jL | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
