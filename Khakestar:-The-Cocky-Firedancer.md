@@ -36,8 +36,8 @@ j6H | (HIGH) DIVE KICK. Stalls air momentum. | 18/Until Landing/0 | 2 | ¼ Float
 4S (Air OK) | Detonate all cinders. | 12/0/20 | See Detonation | See Detonation
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
 1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. Detonates cinder if done on top of one. | 6/6/24(21) | 1/-20 | 1
-Active Cinder | Projectile form of cinder. | n/a | 0/?? | ⅓ \| float
-Detonation | Detonated form of cinder | 0/6/0 | 1/?? | ½ \| Knockdown.
+Active Cinder | (MID) Projectile form of cinder. | n/a | 0/?? | ⅓ \| float
+Detonation | (MID) Detonated form of cinder | 0/6/0 | 1/?? | ½ \| Knockdown.
 Super | It’s a Flash Kick. Your only reversal. Cherish it. | 9/9/30 | 4/-23 | ¼ \| Knockdown
 
 </div><!--EndFragment-->
