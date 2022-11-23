@@ -27,8 +27,8 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 0/-4(-2) | ½\| Wallbounce
 2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/12 | 2/-8 | ⅓\| Launcher
 jL | (HIGH) Quick karate chop | 6/4/4 | 0/+0 | ¼
-jM | (HIGH) Split kick! | 8/6/8 | 1/-2 | ½
-jH | (HIGH) Rising Butterfly Kick | 9/6/12 | 2/-6 | ⅓ smol launch
+jM | (HIGH) Rising Butterfly Kick | 8/6/12 | 2/-6 | ⅓ smol launch
+jH | (HIGH) Split kick! | 9/6/8 | 1/-2 | ½
 5S (Hold OK) | Deep Breath… Gives guard point if completed. You can feather it to make the recovery of *anything* 8 frames. | 14/0/8 | n/a | N/A
 4S (Air OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
 2S (S) | Low-ish profile command Dash. Jump & Special Cancellable. Inputting S again performs a butterfly kick. | 0/0/40 / 6/6/12 | 4/-4 | 2 \| ch wallbounce
