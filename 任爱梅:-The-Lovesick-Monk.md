@@ -10,6 +10,7 @@ The fuck is a weapon? Aimei fights with her hands and feet (especially her feet)
 
 **Mechanics**
 
+Irrepressable. Relentless. Explosive. 
 Aimei is Horai's strike/throw rushdown character: a highly aggressive archetype that uses high speed and oppressive offense to force her opponent on the defensive and keep them there. She accomplishes this with her signature special move: deep breath. By cancelling the recovery of her attacks into deep breath, she can make anything either safe on block or advantaged, forcing her opponent into dangerous gambles in order to escape. Should they refuse to stop blocking, she can open them up with her powerful command grab.
 However, she pays for her enormous offensive ability with poor range on her attacks, low life, and a complete lack of long ranged options. Aimei players will need to utilize her incredible speed to weave through attempts to box her out and get up close and personal.
 
