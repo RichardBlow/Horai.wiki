@@ -10,9 +10,9 @@ I give three words: male belly dancer. Puffy pants, no shirt, some colorful fabr
 
 **Mechanics**
 
-Flashy, Acrobatic, and joyful. Luula dances effortlessly across the battlefield, keeping his opponent at bay and dominating neutral with his gigantic lantern whips, command leap, & cinder traps. He's at his happiest when he and his opponents are at opposite sides of the stage. Unfortunately, his unparalleled range and impressive mobility come at the cost of defense and durability. Luula players will need to stay sharp and keep their opponent at lantern's reach to see success.
+Flashy, Acrobatic, and joyful. Rivin dances effortlessly across the battlefield, keeping his opponent at bay and dominating neutral with his gigantic lantern whips, command leap, & cinder traps. He's at his happiest when he and his opponents are at opposite sides of the stage. Unfortunately, his unparalleled range and impressive mobility come at the cost of defense and durability. Rivin players will need to stay sharp and keep their opponent at lantern's reach to see success.
 
-**Cinders:** Some of Khakestar's specials leave behind cinders, little traps that just sit there doing nothing until Khakestar strikes them with his normals or detonates them using other specials. When struck, cinders turn into projectiles that fly in a straight line based on the angle of the attack, and can ricochet off of the floor.
+**Cinders:** Some of Rivin's specials leave behind cinders, little traps that just sit there doing nothing until Rivin strikes them with his normals or detonates them using other specials. When struck, cinders turn into projectiles that fly in a straight line based on the angle of the attack, and can ricochet off of the floor.
 
 Movelist.
 
