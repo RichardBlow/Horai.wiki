@@ -4,7 +4,7 @@ Practiced and controlled. A woman of the Byzantine Orthodox Church. Unbreakable 
 
 **Visuals:**
 
-Sonya fights with an arming sword reminiscent of a jian. Her left arm is burnt to a crisp, and she uses it and the amulet around her neck to evoke her fire magic. The amulet, of course, was a gift from Katla. Perhaps we can draw some visual parallels between robes/vestments and a hanfu? Her visuals should primarily communicate poise and grace. Her fire-enhanced specials, however, can allow some recklessness to bleed in. Amusingly, her specials are also mechanically where she throws caution to the wind and gambles with a big call-out.
+Poise & grace, with an occasional edge of ferocity. Those are the main vibes Sonya's visuals should evoke. Sonya fights with an arming sword reminiscent of a jian. Her left arm is burnt to a crisp, and she uses it and the amulet around her neck to evoke her fire magic. The amulet, of course, was a gift from her former lover, Katla. Perhaps we can draw some visual parallels between robes/vestments and a hanfu? While most of her movements & attacks are flowing and controlled, her fire-enhanced specials are where her recklessness seeps out. Amusingly, her specials are also mechanically where she throws caution to the wind and gambles with a big call-out.
 
 **Sound:**
 
