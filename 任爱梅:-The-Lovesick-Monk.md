@@ -4,7 +4,7 @@ A child qigong prodigy and daughter of a great Western general, Aimei's life was
 
 **Art**
 
-The fuck is a weapon? Aimei fights with her hands and feet (especially her feet) using [Changquan](https://en.wikipedia.org/wiki/Changquan). 
+The fuck is a weapon? Aimei fights with her hands and feet (especially her feet) using [Changquan](https://en.wikipedia.org/wiki/Changquan). Her movement should convey flexibility & explosive energy. Something that could be fun to play with visually: the 梅 (mei) in Aimei means plum!
 
 **Sound**
 
