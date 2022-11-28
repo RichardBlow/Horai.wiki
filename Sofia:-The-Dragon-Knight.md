@@ -4,13 +4,13 @@ Practiced and controlled. A woman of the Byzantine Orthodox Church. Unbreakable 
 
 **Visuals:**
 
-Poise & grace, with an occasional edge of ferocity. Those are the main vibes Sonya's visuals should evoke. Sonya fights with an arming sword reminiscent of a jian. Her left arm is burnt to a crisp, and she uses it and the amulet around her neck to evoke her fire magic. The amulet, of course, was a gift from her former lover, Katla. Perhaps we can draw some visual parallels between robes/vestments and a hanfu? While most of her movements & attacks are flowing and controlled, her fire-enhanced specials are where her recklessness seeps out. Amusingly, her specials are also mechanically where she throws caution to the wind and gambles with a big call-out.
+Poise & grace, with an occasional edge of ferocity. Those are the main vibes Sofia's visuals should evoke. Sofia fights with an arming sword reminiscent of a jian. Her left arm is burnt to a crisp, and she uses it and the amulet around her neck to evoke her fire magic. The amulet, of course, was a gift from her former lover, Katla. Perhaps we can draw some visual parallels between robes/vestments and a hanfu? While most of her movements & attacks are flowing and controlled, her fire-enhanced specials are where her recklessness seeps out. Amusingly, her specials are also mechanically where she throws caution to the wind and gambles with a big call-out.
 
 **Sound:**
 
 **Gameplay & Mechanics:**
 
-  Sonya is a shoto: a well-rounded generalist archetype characterized by strong mid-range control and the holy trinity of special moves: a fireball, an advancing attack, and an invincible reversal (also known as a DP). She uses these tools along with a suite of other powerful call-out tools to dictate the pace of a match & contain her opponent, punishing them heavily for overextending against her.
+  Sofia is a shoto: a well-rounded generalist archetype characterized by strong mid-range control and the holy trinity of special moves: a fireball, an advancing attack, and an invincible reversal (also known as a DP). She uses these tools along with a suite of other powerful call-out tools to dictate the pace of a match & contain her opponent, punishing them heavily for overextending against her.
  
 Movelist:
 Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
