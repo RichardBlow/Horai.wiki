@@ -33,6 +33,6 @@ jH | (HIGH) Split kick! | 9/6/8 | 1/-2 | ½
 5S (Hold OK) | Deep Breath… Gives point of armor if completed. You can feather it to make the recovery of *anything* 10 frames. | 18/0/10 | n/a | N/A
 4S (Air OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
 2S (S) | Low-ish profile command Dash. Jump & Special Cancellable. Inputting S again performs a butterfly kick. | 0/0/40 / 6/6/12 | 4/-2 | 2 \| ch wallbounce
-6S (AIR OK!!) | (MID) Rising corkscrew kick. | 9/9/30 | 4/-22 | ½ \| launch/KD
+6S (AIR OK!!) | (MID) Rising corkscrew kick. | 9/9/30 | 3/-24 | ½ \| launch/KD
 Super | (High) A powerful divekick named… | 5/Until Landing/6 | 1/~+10… Ish? | ⅓\| ground bounce
 
