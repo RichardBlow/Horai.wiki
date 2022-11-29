@@ -23,12 +23,12 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 5M | (MID) Spinning back kick. | 12/3/18 | 2/-10 (+4 w/ breath cancel) | ½
 2M | (LOW) Relatively quick leg sweep. | 9/3/15 | 1/-8 (+1) | ⅓
 3M | (LOW) Tall double hitting leg sweep. | 12/3(3)3/15 | 1/-8 (+2) | ½ \| Knockdown.
-5H | (MID) Rising Knee. | 6/6/6 | 4/+4 | ⅓ \| Mini launcher
-6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2 | ½ \| ch wallbounce
+5H | (MID) Rising Knee. | 6/6/6 | 4/+4(+8) | ⅓ \| Mini launcher
+6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2(+6) | ½ \| ch wallbounce
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 0/-4(+0) | ½\| Wallbounce
-2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/12 | 2/-8 | ⅓\| Launcher
-jL | (HIGH) Quick karate chop | 6/4/4 | 0/+0 | ¼
-jM | (HIGH) Rising Butterfly Kick | 8/6/12 | 2/-6 | ⅓ smol launch
+2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/12 | 1/-10(+2) | ⅓\| Launcher
+jL | (HIGH) Quick karate chop | 6/4/4 | 0 | ¼
+jM | (HIGH) Rising Butterfly Kick | 8/6/12 | 1 | ⅓ smol launch
 jH | (HIGH) Split kick! | 9/6/8 | 1/-2 | ½
 5S (Hold OK) | Deep Breath… Gives point of armor if completed. You can feather it to make the recovery of *anything* 8 frames. | 18/0/8 | n/a | N/A
 4S (Air OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
