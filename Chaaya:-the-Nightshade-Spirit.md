@@ -24,7 +24,7 @@ Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | 
 2L | (LOW) Fast Low. Welcome to high/low Hell. | 5/2/5 | 0/+1 | .¼
 5M | (MID) Fast poke. Whiffs on crouchers. | 9/4/16 | 1/-10 | ½
 3M | (LOW) POWER SLIDE. Low... Ish profile.| 12/6/21 | 1/-14 | ¼ \| Hard knockdown
-2M | (LOW) Lower risk low profile. | 10/2/16 | 1/-6 | ½
+2M | (LOW) Lower risk low profile. | 10/2/18 | 1/-10 | ½
 5H | (MID) Crank those plus frames! | 6/2(2)2/6 | 2/+0 | ¼ \| Float?
 2H | (MID) Mediocre anti-air & launcher | 9/6/18 | 3/-10 | ½ \| launcher
 jL | (HIGH) Fast a2a | 6/4/4 | 0 | 1/4
