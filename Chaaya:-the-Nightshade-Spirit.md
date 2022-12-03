@@ -22,7 +22,7 @@ Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | 
 5L | (MID) Privileged Jab | 4/2/6 | 0/+0 | ¼
 3L | (HIGH) Airborne overhead. | 18/2/8 | 0/-2 | ⅓
 2L | (LOW) Fast Low. Welcome to high/low Hell. | 5/2/5 | 0/+1 | .¼
-5M | (MID) Fast poke. Whiffs on crouchers. | 9/4/16 | 1/-10 | ½
+5M | (MID) Fast poke. Whiffs on crouchers. | 9/3/18 | 1/-10 | ½
 3M | (LOW) POWER SLIDE. Low... Ish profile.| 12/9/18 | 1/-17 | ¼ \| Hard knockdown
 2M | (LOW) Lower risk low profile. | 10/4/16 | 1/-10 | ½
 5H | (MID) Crank those plus frames! | 6/2(2)2/6 | 2/+0 | ¼ 
