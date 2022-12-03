@@ -19,7 +19,7 @@ Tricky, evasive, and living on a knife's edge. This is how it feels to play Chaa
 
 Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
 -- | -- | -- | -- | --
-5L | (MID) Privileged Jab | 4/1/6 | 0/+1 | ¼
+5L | (MID) Privileged Jab | 4/2/6 | 0/+1 | ¼
 3L | (HIGH) Airborne overhead. | 18/2/8 | 0/-2 | ⅓
 2L | (LOW) Fast Low. Welcome to high/low Hell. | 5/2/5 | 0/+1 | .¼
 5M | (MID) Fast poke. Whiffs on crouchers. | 9/4/16 | 1/-10 | ½
