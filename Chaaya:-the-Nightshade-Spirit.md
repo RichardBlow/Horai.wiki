@@ -30,7 +30,7 @@ Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | 
 jL | (HIGH) Fast a2a | 6/4/4 | 0 | 1/4
 j2L | (HIGH) Chaaya fashions themselves into a drill and corkscrews straight down. | 16/until landing | 0 | 1/4
 jM | (HIGH) DIVEKICK. Freezes air momentum. | 18/until landing | 1 | ½ \| air ground bounce.
-jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 10/6/6 | 2 | ¼
+jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 10/2(2)2(2)(2)/6 | 2 | ¼
 6S- Nightshade Berry (Air OK) | Toss a seed in an arc. The seed is a single hit projectile. Arc can be influenced by holding up or down. Up to two seeds max can be active at once. Stalls air momentum. | 12/0/20 | 0 | ⅓
 5S- New Life (Air OK) | Causes seeds to explosively sprout into a tree. The tree can later be clung to… | 3/0/8 | 2/~+4 | ⅓, float.
 Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to the tree until they let go. Letting go destroys the tree. | lol | lmao |  
