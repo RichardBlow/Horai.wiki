@@ -7,3 +7,5 @@
 [The Story](https://github.com/RichardBlow/Horai/wiki/The-Story)
 
 [Deprecated Documents](https://github.com/RichardBlow/Horai/wiki/Deprecated-Documents)
+
+[Art Resource Directory](https://github.com/RichardBlow/Horai/wiki/Art-Resource-Page)
