@@ -13,6 +13,9 @@ Poise & grace, with an occasional edge of ferocity. Those are the main vibes Sof
   Sonya is a shoto: a well-rounded generalist archetype characterized by strong mid-range control and the holy trinity of special moves: a fireball, an advancing attack, and an invincible reversal (also known as a DP). She uses these tools along with a suite of other powerful call-out tools to dictate the pace of a match & contain her opponent, punishing them heavily for overextending against her.
  
 Movelist:
+
+![SonyaStickFigures](https://user-images.githubusercontent.com/111552509/205523731-3d4ed5b7-4797-41b0-8b0a-381014b6803a.png)
+
 Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
 -- | -- | -- | -- | --
 5L | (MID) Basic jab. Whiffs on crouchers. | 5/2/5 | 0/+1 | 1/4
@@ -35,5 +38,3 @@ Super | (MID) BIG fireball. | 11/0/0 | 2/+12 | .5/HKD
 </div><!--EndFragment-->
 </body>
 </html>
-
-![SonyaStickFigures](https://user-images.githubusercontent.com/111552509/205523731-3d4ed5b7-4797-41b0-8b0a-381014b6803a.png)
