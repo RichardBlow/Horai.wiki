@@ -1,4 +1,6 @@
 
+![20221204_114851](https://user-images.githubusercontent.com/116531598/205521419-0fffcdc2-abea-4838-9c02-03c86aabdf26.png)
+
 ![background](https://user-images.githubusercontent.com/116531598/205521392-e0674eb7-2c8d-4a5e-8c4a-d81b7cc29e74.png)
 What is says on the title. Post sketches here so we can easily see 'em all.
 
