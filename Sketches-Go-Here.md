@@ -7,3 +7,5 @@
 What is says on the title. Post sketches here so we can easily see 'em all.
 
 ![](https://cdn.discordapp.com/attachments/1023714364454354984/1042514367779975198/s1.png)
+
+![Adrian's Wukong](https://user-images.githubusercontent.com/111552509/205522429-c6a9ba05-2b6e-43c7-b52b-36112e35a5bd.png)
