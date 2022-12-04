@@ -14,8 +14,6 @@ Poise & grace, with an occasional edge of ferocity. Those are the main vibes Sof
  
 Movelist:
 
-![SonyaStickFigures](https://user-images.githubusercontent.com/111552509/205523731-3d4ed5b7-4797-41b0-8b0a-381014b6803a.png)
-
 Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
 -- | -- | -- | -- | --
 5L | (MID) Basic jab. Whiffs on crouchers. | 5/2/5 | 0/+1 | 1/4
