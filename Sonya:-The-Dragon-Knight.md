@@ -24,14 +24,14 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 [5H](https://imgur.com/a/n552BGU) | (MID) Forceful downward sword chop. | 6/6/6 | 3/+2 | 1/3
 [6H](https://imgur.com/a/aF5NnSX) | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3,3/9 | 4/+18 | ½ \|\| Launch
 [2H](https://imgur.com/a/1L4aaTI) | (MID) Diagonal sword swipe. Strong anti-air. | 6/9/18 | 2/-14 | 1\|\|Launch.
-jL | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
-jM | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
-jH | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 | 1
+[jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
+[jM](https://imgur.com/a/5LbJnSQ) | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
+[jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 | 1
 [5S](https://imgur.com/a/BtzBASM) (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
 [4S](https://imgur.com/a/zfXNau8) | (MID) Explosive fire-laced sword slash. | 6/6/16 | 4/-6 | 2/HKD & Wallbounce
 [6S](https://imgur.com/a/tEWvazf) (Air OK) | (High) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 20/6/10 | 3/-2 | 1/2 \|\| air ground bounce.
 [2S](https://imgur.com/a/ACLZdcb) (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
-Super | (MID) BIG fireball. | 11/0/0 | 2/+12 | .5/HKD
+Super | (MID) BIG fireball. Can potentially re-use 5S animation. | 11/0/0 | 2/+12 | .5/HKD
 
 </div><!--EndFragment-->
 </body>
