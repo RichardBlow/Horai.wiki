@@ -22,14 +22,14 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 2M | (LOW) Wide, crouching sword swipe. | 12/2/14 | 1/-8 | 1
 3M | (LOW) Very low profile leg sweep | 10/9/12 | 1/-10 | 1/2\|\|Knockdown
 5H | (MID) Forceful downward sword chop. | 6/6/6 | 3/+2 | 1/3
-6H | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3,3/9 | 4/+18 | ½\|\|Launch
+6H | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3,3/9 | 4/+18 | ½ \|\| Launch
 2H | (MID) Diagonal sword swipe. Strong anti-air. | 6/9/18 | 2/-14 | 1\|\|Launch.
 jL | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
 jM | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
 jH | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 | 1
 5S (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
 4S | (MID) Explosive fire-laced sword slash. | 6/6/16 | 4/-6 | 2/HKD & Wallbounce
-6S (Air OK) | (High) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 20/6/10 | 3/-2 | 1/2\|\|air ground bounce. | https://imgur.com/a/tEWvazf
+6S (Air OK) | (High) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 20/6/10 | 3/-2 | 1/2 \|\| air ground bounce.
 2S (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
 Super | (MID) BIG fireball. | 11/0/0 | 2/+12 | .5/HKD
 
