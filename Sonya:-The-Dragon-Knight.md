@@ -30,7 +30,7 @@ jH | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 
 [5S](https://imgur.com/a/BtzBASM) (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
 [4S](https://imgur.com/a/zfXNau8) | (MID) Explosive fire-laced sword slash. | 6/6/16 | 4/-6 | 2/HKD & Wallbounce
 [6S](https://imgur.com/a/tEWvazf) (Air OK) | (High) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 20/6/10 | 3/-2 | 1/2 \|\| air ground bounce.
-2S (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
+[2S](https://imgur.com/a/ACLZdcb) (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
 Super | (MID) BIG fireball. | 11/0/0 | 2/+12 | .5/HKD
 
 </div><!--EndFragment-->
