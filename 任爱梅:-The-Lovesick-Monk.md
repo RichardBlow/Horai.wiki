@@ -27,8 +27,8 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2(+4) | ½ \| ch wallbounce
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 0/-4(-2) | ½\| Wallbounce
 2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/12 | 1/-10(+0) | ⅓\| Launcher
-jL | (HIGH) Rising Butterfly Kick | 8/6/12 | 1 | ⅓ smol launch
-jM | (HIGH) Split kick! | 9/6/8 | 1/-2 | ½
+jL | (HIGH) Rising Butterfly Kick | 6/6/12 | 1 | ⅓ smol launch
+jM | (HIGH) Split kick! | 10/6/8 | 1/-2 | ½
 jH | (HIGH) DIVE KICK. Freezes air momentum | 18/Until Landing/6 | 0 | ¼ air groundbounce
 5S (Hold OK) | Deep Breath… Gives point of armor if completed. You can feather it to make the recovery of *anything* 10 frames. | 22/0/10 | n/a | N/A
 4S (Air OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
