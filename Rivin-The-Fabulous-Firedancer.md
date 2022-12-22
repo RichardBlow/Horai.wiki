@@ -27,7 +27,7 @@ Khakestar | Description | Startup/Active/Recovery | Attack Lvl/Frame advantage |
 3M | (LOW) Airborne sweep! | 10/4/14 | 1/-10 | ⅓ \| Knockdown.
 2M | (MID) Lowish profile diagonal lantern whip. Strong anti-air. Keep fearing the dead zone. | 9/8/16 | 1/-11 | 1
 5H | (MID) Downward, slightly advancing lantern twirl. | 6/6/6 | 3/+2 | ¼
-2H | (MID) BIG Upward lantern twirl. | 12/9/15 | 2/-12 | 1 \| Launcher
+2H | (MID) BIG Upward lantern twirl. | 12/9/21 | 4/-14 | 1 \| Launcher
 jL | (HIGH) Rising backflip kick. | 6/3/6 | 0 | ¼
 jM | (HIGH) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
 jH | (HIGH) Diagonal air to ground lantern whip! Vacuums on hit. | 12/3/6 | 2 | ⅓ \| Float
