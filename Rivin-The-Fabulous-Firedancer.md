@@ -26,12 +26,12 @@ Khakestar | Description | Startup/Active/Recovery | Attack Lvl/Frame advantage |
 5M | (MID) Looong Lantern Whip! Vulnerable to low profiles. Fear the dead zone | 14/6/16 | 1/-12 | 1
 3M | (LOW) Airborne sweep! | 10/4/12 | 2/-4 | ⅓ \| Knockdown.
 2M | (MID) Lowish profile diagonal lantern whip. Strong anti-air. Keep fearing the dead zone. | 9/6/18 | 1/-11 | 1
-5H | (MID) Downward, slightly advancing lantern twirl. | 6/3/6 | 2/+3 | ¼
+5H | (MID) Downward, slightly advancing lantern twirl. | 6/6/6 | 3/+2 | ¼
 2H | (MID) Upward lantern twirl. | 8/6/15 | 1/-8 | ⅓ \| Launcher
 jL | (HIGH) Rising backflip kick. | 6/3/6 | 0 | ¼
-jM | (MID) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
-jH | (MID) Diagonal air to ground lantern whip! Bigass horizontal deadzone. | 12/3/6 | 1 | ⅓ \| Float
-j6H | (HIGH) DIVE KICK. Stalls air momentum. | 18/Until Landing/0 | 2 | ¼ Float
+jM | (HIGH) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
+jH | (HIGH) Diagonal air to ground lantern whip! Vacuums on hit. | 12/3/6 | 2 | ⅓ \| Float
+j6H | (HIGH) DIVE KICK. Stalls air momentum. | 18/Until Landing/0 | 1 | ¼ Float
 5S(S) (Air OK) | The djinn lobs a cinder up in an arc. Pressing S again freezes it in place. | 10/0/26 | n/a | n/a
 4S (Air OK) | Detonate all cinders. | 12/0/20 | See Detonation | See Detonation
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
