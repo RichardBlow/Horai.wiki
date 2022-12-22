@@ -17,7 +17,7 @@ Movelist:
 Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | pushback/launch
 -- | -- | -- | -- | --
 5L | (MID) Quick snakey bite. | 6/2/4 | 0/+2 | ¼ 
-2L | (LOW) Crouching snakey bite. | 5/1/6 | 0/+1 | ¼
+2L | (LOW) Crouching snakey bite. | 5/2/6 | 0/+1 | ¼
 5M | (MID) Chonky hammer fist. | 14/4/16 | 1/-12 | 1/2
 2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 10/2/12 | 2/-2 | -1/3  
 3M | (LOW) BIG Leg Sweep. | 10/10/14 | 1/-14 |  ¼ \| Knockdown.
@@ -28,10 +28,10 @@ jL | (High) Air snakey bite! | 6/3/6 | 1 | ¼
 jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
 5S | (MID) Zahak advances while breathing a torrent of venom. | 24/24/3 | 4/~+13 | ¼
-2S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to cancel the attack. | 21/6/6 OR 21/0/0 | 0/-4 | ½
-6S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/3/15 | 1/-14 | ½ \| air ground bounce.
+6S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to extend the duration of the cloud. | 21/6/6 OR 30/6/6 | 0/-4 | ½
+2S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/3/15 | 1/-14 | ½ \| air ground bounce.
 4S | (THROW) Zahak's snakes lift their victim by the throat while Zahak goes to town with his fists & a finishing headbutt. | 4/4/24 (whiff) | lmao | Hard knockdown
-Super | Venom fireball. Knocks down & seals jumps & backdashes for a duration. | 12/0/4 | 0 | Hard knockdown
+Super | Venom fireball. Knocks down & seals jumps & backdashes for a duration. | 12/0/4 | 0 | Knockdown
 
 </div><!--EndFragment-->
 </body>
