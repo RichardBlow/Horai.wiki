@@ -23,9 +23,9 @@ Khakestar | Description | Startup/Active/Recovery | Attack Lvl/Frame advantage |
 -- | -- | -- | -- | --
 5L | (MID) Quick, slightly retreating horizontal lantern whip. | 6/2/8 | 1/+0 | ½
 2L | (LOW) LOOOW profile leg sweep | 5/2/4 | 0/+2 | ¼
-5M | (MID) Looong Lantern Whip! Vulnerable to low profiles. Fear the dead zone | 14/6/16 | 1/-12 | 1
-3M | (LOW) Airborne sweep! | 10/4/12 | 2/-4 | ⅓ \| Knockdown.
-2M | (MID) Lowish profile diagonal lantern whip. Strong anti-air. Keep fearing the dead zone. | 9/6/18 | 1/-11 | 1
+5M | (MID) Looong Lantern Whip! Vulnerable to low profiles. Fear the dead zone | 14/8/16 | 1/-14 | 1
+3M | (LOW) Airborne sweep! | 10/4/14 | 1/-10 | ⅓ \| Knockdown.
+2M | (MID) Lowish profile diagonal lantern whip. Strong anti-air. Keep fearing the dead zone. | 9/8/16 | 1/-11 | 1
 5H | (MID) Downward, slightly advancing lantern twirl. | 6/6/6 | 3/+2 | ¼
 2H | (MID) BIG Upward lantern twirl. | 12/9/15 | 2/-12 | 1 \| Launcher
 jL | (HIGH) Rising backflip kick. | 6/3/6 | 0 | ¼
