@@ -16,14 +16,14 @@ Movelist:
 
 Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
 -- | -- | -- | -- | --
-5L | (MID) Basic jab. Whiffs on crouchers. | 5/2/5 | 0/+1 | 1/4
-2L | (MID) Abare for crouchers. Moves forward slightly. | 6/2/5 | 0/+1 | 1/4
+5L | (LOW) Quick roundhouse kick aimed at the ankles. | 6/4/4 | 1/+2 | 1/4
+2L | (MID) Abare for crouchers. Moves forward slightly. | 5/2/5 | 0/+1 | 1/4
 [5M](https://imgur.com/a/phnbSAz) | (MID) Advancing sword thrust. | 12/4/16 | 1/-12 | 1\|\|1
 [2M](https://imgur.com/a/D7vBsnL) | (LOW) Wide, crouching sword swipe. | 12/2/14 | 1/-8 | 1
-[3M](https://imgur.com/a/Z7X4dk8) | (LOW) Very low profile leg sweep | 10/9/12 | 1/-10 | 1/2\|\|Knockdown
+[3M](https://imgur.com/a/Z7X4dk8) | (LOW) Very low profile leg sweep | 10/10/12 | 1/-12 | 1/2\|\|Knockdown
 [5H](https://imgur.com/a/n552BGU) | (MID) Forceful downward sword chop. | 6/6/6 | 3/+2 | 1/3
 [6H](https://imgur.com/a/aF5NnSX) | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3,3/9 | 4/+18 | ½ \|\| Launch
-[2H](https://imgur.com/a/1L4aaTI) | (MID) Diagonal sword swipe. Strong anti-air. | 6/9/18 | 2/-14 | 1\|\|Launch.
+[2H](https://imgur.com/a/1L4aaTI) | (MID) Rising diagonal sword swipe. | 6/9/18 | 2/-14 | 1\|\|Launch.
 [jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
 [jM](https://imgur.com/a/5LbJnSQ) | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
 [jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 | 1
