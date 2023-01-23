@@ -37,7 +37,7 @@ Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to t
 Direction+S- Launch (Cling Only) | (HIGH) Chaaya lunges in target direction. Reuse jM animation. If no direction is specified, they lunge in the direction of the nearest tree. Jump & attack cancellable at any point. If the button is held down, Chaaya will not cling to trees. | 10/12/14 | 1 | ½
 22- Release | Allows Chaaya to fall from a tree without performing an attack. | 4/0/0 |   |  
 1/2/3S (Air OK) | Spawns 2 trees in different positions depending on which direction was used. No hitboxes, though. | 0/0/28 |   |  
-Super | (THROW) Raging Demon :3 | 11/6/12 (whiff) |   | Hard knockdown
+Super | (THROW) Raging Demon :3 | 11/6/20 (whiff) |   | Hard knockdown
 
 </div><!--EndFragment-->
 </body>
