@@ -31,7 +31,7 @@ Khakestar | Description | Startup/Active/Recovery | Attack Lvl/Frame advantage |
 jL | (HIGH) Rising backflip kick. | 6/2,2/6 | 0 | ¼
 jM | (HIGH) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
 jH | (HIGH) Diagonal air to ground lantern whip! | 12/3/6 | 2 | ⅓ \| Float
-j6H | (HIGH) Deeper angled diagonal lantern whip. Vacuums on hit. | 18/Until Landing/0 | 1 | ¼ Float
+j6H | (HIGH) Deeper angled diagonal lantern whip. Vacuums on hit. | 14/2/10 | 3 | ¼ Float
 5S(S) (Air OK) | The djinn lobs a cinder up in an arc. Pressing S again freezes it in place. | 10/0/26 | n/a | n/a
 4S (Air OK) | Detonate all cinders. | 12/0/20 | See Detonation | See Detonation
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
