@@ -22,13 +22,13 @@ Movelist.
 Khakestar | Description | Startup/Active/Recovery | Attack Lvl/Frame advantage | Pushback
 -- | -- | -- | -- | --
 5L | (MID) Quick, slightly retreating horizontal lantern whip. | 6/2/8 | 1/+0 | ½
-2L | (LOW) LOOOW profile leg sweep | 5/2/4 | 0/+2 | ¼
+2L | (LOW) LOOOW profile leg sweep | 5/2/5 | 0/+1 | ¼
 5M | (MID) Looong Lantern Whip! Vulnerable to low profiles. Fear the dead zone | 14/8/16 | 1/-14 | 1
 3M | (LOW) Airborne sweep! | 10/4/14 | 1/-10 | ⅓ \| Knockdown.
 2M | (MID) Lowish profile diagonal lantern whip. Strong anti-air. Keep fearing the dead zone. | 9/8/16 | 1/-11 | 1
 5H | (MID) Downward, slightly advancing lantern twirl. | 6/6/6 | 3/+2 | ¼
-2H | (MID) BIG Upward lantern twirl. | 12/9/21 | 4/-14 | 1 \| Launcher
-jL | (HIGH) Rising backflip kick. | 6/3/6 | 0 | ¼
+2H | (MID) BIG Upward lantern twirl. | 12/9/15 | 3/-10 | 1 \| Launcher
+jL | (HIGH) Rising backflip kick. | 6/2,2/6 | 0 | ¼
 jM | (HIGH) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
 jH | (HIGH) Diagonal air to ground lantern whip! | 12/3/6 | 2 | ⅓ \| Float
 j6H | (HIGH) Deeper angled diagonal lantern whip. Vacuums on hit. | 18/Until Landing/0 | 1 | ¼ Float
