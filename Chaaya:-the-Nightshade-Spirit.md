@@ -25,12 +25,12 @@ Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | 
 5M | (MID) Fast poke. Whiffs on crouchers. | 9/3/18 | 1/-10 | ½
 3M | (LOW) POWER SLIDE. Low... Ish profile.| 12/9/18 | 1/-17 | ¼ \| knockdown
 2M | (LOW) Lower risk low profile. | 10/4/16 | 1/-10 | ½
-5H | (MID) Crank those plus frames! | 6/2(2)2/6 | 2/+0 | ¼ 
+5H | (LOW) Vines stab into the ground. | 6/2(2)2/8 | 2/-2 | ¼ 
 2H | (MID) Mediocre anti-air & launcher | 9/6/18 | 3/-10 | ½ \| launcher
 jL | (HIGH) Fast a2a | 6/4/4 | 0 | 1/4
 j2L | (HIGH) Chaaya fashions themselves into a drill and corkscrews straight down. | 16/until landing | 0 | 1/4
 jM | (HIGH) DIVEKICK. Freezes air momentum. | 18/until landing | 1 | ½ \| air ground bounce.
-jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 16/2(2)2(2)2/6 | 1 | ¼
+jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 18/2(2)2(2)2/6 | 1 | ¼
 6S- Nightshade Berry (Air & Hold OK) | Toss a seed in an arc. The seed is a single hit projectile. Up to two seeds max can be active at once. Stalls air momentum. | 12/0/21 | 0 | ⅓
 5S- New Life (Air OK) | Causes seeds to explosively sprout into a tree. The tree can later be clung to… | 15/0/12 | 4/~+4 | ⅓, knockdown.
 Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to the tree until they let go. Letting go destroys the tree. | lol | lmao |  
