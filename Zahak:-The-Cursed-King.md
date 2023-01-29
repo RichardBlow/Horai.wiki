@@ -27,7 +27,7 @@ Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | p
 jL | (High) Air snakey bite! | 6/3/6 | 1 | ¼
 jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
-5S | (MID) Zahak lunges forward and breathes a cloud of venom. | 12/18/3 | 4/-2 | ¼
+5S | (MID) Zahak lunges forward and breathes a cloud of venom. | 12/18/3 | 4/-5~-2 | ¼
 6S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to extend the duration of the cloud. | 21/6/6 OR 30/6/6 | 0/-4 | ½
 2S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/3/18 | 1/-11 | ½ \| air ground bounce.
 4S | (THROW) Zahak's snakes lift their victim by the throat while Zahak goes to town with his fists & a finishing headbutt. | 4/4/24 (whiff) | lmao | Hard knockdown
