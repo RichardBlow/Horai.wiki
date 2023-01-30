@@ -16,20 +16,20 @@ Movelist:
 
 Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
 -- | -- | -- | -- | --
-5L | (LOW) Quick roundhouse kick aimed at the ankles. | 6/4/4 | 1/+2 | 1/4
-2L | (MID) Abare for crouchers. Moves forward slightly. | 5/2/5 | 0/+1 | 1/4
-[5M](https://imgur.com/a/phnbSAz) | (MID) Advancing sword thrust. | 12/4/16 | 1/-12 | 1\|\|1
-[2M](https://imgur.com/a/D7vBsnL) | (LOW) Wide, crouching sword swipe. | 12/2/14 | 1/-8 | 1
-[3M](https://imgur.com/a/Z7X4dk8) | (LOW) Very low profile leg sweep | 10/10/12 | 1/-12 | 1/2\|\|Knockdown
-[5H](https://imgur.com/a/n552BGU) | (MID) Forceful downward sword chop. | 6/6/6 | 3/+2 | 1/3
+5L | (LOW) Quick roundhouse kick aimed at the ankles. | 6/8/4 | 2/+0 | 1/4
+2L | (MID) Abare for crouchers. Moves forward slightly. | 5/2/7 | 1/+1 | 1/4
+[5M](https://imgur.com/a/phnbSAz) | (MID) Advancing sword thrust. | 12/6/18 | 2/-12 | 1\|\|1
+[2M](https://imgur.com/a/D7vBsnL) | (LOW) Wide, crouching sword swipe. | 12/4/16 | 1/-10 | 1
+[3M](https://imgur.com/a/Z7X4dk8) | (LOW) Very low profile leg sweep | 10/10/12 | 2/-10 | 1/2\|\|Knockdown
+[5H](https://imgur.com/a/n552BGU) | (MID) Forceful downward sword chop. | 8/6/6 | 3/+2 | 1/3
 [6H](https://imgur.com/a/aF5NnSX) | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3,3/9 | 4/+18 | ½ \|\| Launch
 [2H](https://imgur.com/a/1L4aaTI) | (MID) Rising diagonal sword swipe. | 6/9/18 | 2/-14 | 1\|\|Launch.
 [jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
 [jM](https://imgur.com/a/5LbJnSQ) | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
 [jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 | 1
 [5S](https://imgur.com/a/BtzBASM) (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
-[4S](https://imgur.com/a/zfXNau8) | (MID) Explosive fire-laced sword slash. | 6/6/16 | 4/-6 | 2/HKD & Wallbounce
-[6S](https://imgur.com/a/tEWvazf) (Air OK) | (High) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 20/6/10 | 3/-2 | 1/2 \|\| air ground bounce.
+[4S](https://imgur.com/a/zfXNau8) | (MID) Explosive fire-laced sword slash. | 9/3/21 | 4/-8 | 2/HKD & Wallbounce
+[6S](https://imgur.com/a/tEWvazf) (Air OK) | (High) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 21/6/9 | 3/-1 | 1/2 \|\| air ground bounce.
 [2S](https://imgur.com/a/ACLZdcb) (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
 Super | (MID) BIG fireball. Can potentially re-use 5S animation. | 11/0/0 | 2/+12 | .5/HKD
 
