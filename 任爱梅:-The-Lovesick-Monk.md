@@ -18,8 +18,8 @@ Movelist:
 
 Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 -- | -- | -- | -- | --
-5L | (MID) Jab #1... | 4/2/8 | 1/+0 | 1/4
-2L | (MID) Jab #2... | 5/2/7 | 1/+1 | 1/4
+5L | (MID) Quick combination knee/axe kick | 3/1,3/21 | 0/-16(-2) | 1/4
+2L | (MID) lil crouching jab. | 5/2/7 | 1/+1 | 1/4
 5M | (MID) Spinning back kick. | 12/6/15 | 2/-10 (+2 w/ breath cancel) | ½
 2M | (LOW) Relatively quick leg sweep. | 9/3/18 | 1/-12 (+0) | ⅓
 3M | (LOW) Tall double hitting leg sweep. | 12/3(3)3/9 | 2/-8 (+2) | ½ \| Knockdown.
