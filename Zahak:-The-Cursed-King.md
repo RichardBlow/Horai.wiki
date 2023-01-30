@@ -16,15 +16,15 @@ Movelist:
 
 Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | pushback/launch
 -- | -- | -- | -- | --
-5L | (MID) Quick snakey bite. | 6/2/4 | 0/+2 | ¼ 
-2L | (LOW) Crouching snakey bite. | 5/2/5 | 0/+1 | ¼
-5M | (MID) Chonky hammer fist. | 12/6/18 | 1/-12 | 1/2
-2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 12/4/16 | 2/-8 | -1/3  
-3M | (LOW) BIG Leg Sweep. | 10/10/14 | 1/-14 |  ¼ \| Knockdown.
-5H | (MID) Forceful standing stomp.| 6/6/6 | 4/+4 | ¼ \| air groundbounce.
-6H | (MID) Advancing, armored lariat. | 12/6/15  | 3/-7 | 1/4 \| wallbounce. 
+5L | (MID) Quick snakey bite. | 6/2/6 | 1/+2 | ¼ 
+2L | (LOW) Crouching snakey bite. | 5/2/7 | 1/+1 | ¼
+5M | (MID) Chonky hammer fist. | 12/6/15 | 2/-9 | 1/2
+2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 12/4/16 | 3/-6 | -1/3  
+3M | (LOW) BIG Leg Sweep. | 10/10/14 | 3/-10 |  ¼ \| Knockdown.
+5H | (MID) Forceful standing stomp.| 8/6/6 | 4/+4 | ¼ \| air groundbounce.
+6H | (MID) Advancing, armored lariat. | 12/6/18  | 3/-10 | 1/4 \| wallbounce. 
 2H | (MID) The snakes lash out to launch their victim upward. | 9/8/18 | 3/-12 | ¼\|launcher
-jL | (High) Air snakey bite! | 6/3/6 | 1 | ¼
+jL | (High) Air snakey bite! | 6/3/8 | 1 | ¼
 jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
 5S | (MID) Zahak lunges forward and breathes a cloud of venom. | 12/18/3 | 4/-5~-2 | ¼ \| stagger
