@@ -22,13 +22,13 @@ Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | p
 2M | (LOW) Zahak's snakes lunge forward and pull their victim in. | 12/4/16 | 3/-6 | -1/3  
 3M | (LOW) BIG Leg Sweep. | 10/10/14 | 3/-10 |  ¼ \| Knockdown.
 5H | (MID) Forceful standing stomp.| 8/6/6 | 4/+4 | ¼ \| air groundbounce.
-6H | (MID) Advancing, armored lariat. | 12/6/18  | 3/-10 | 1/4 \| wallbounce. 
 2H | (MID) The snakes lash out to launch their victim upward. | 9/8/18 | 3/-12 | ¼\|launcher
 jL | (High) Air snakey bite! | 6/3/8 | 1 | ¼
 jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
 5S | (MID) Zahak lunges forward and breathes a cloud of venom. | 12/18/3 | 4/-5~-2 | ¼ \| stagger
-6S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to extend the duration of the cloud. | 21/6/6 OR 30/6/6 | 0/-4 | ½
+6S | (MID) Advancing, armored lariat. | 12/6/18  | 3/-10 | 1/4 \| wallbounce. 
+3S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to extend the duration of the cloud. | 21/6/6 OR 30/6/6 | 0/-4 | ½
 2S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/3/18 | 1/-11 | ½ \| air ground bounce.
 4S | (THROW) Zahak's snakes lift their victim by the throat while Zahak goes to town with his fists & a finishing headbutt. | 4/4/24 (whiff) | lmao | Hard knockdown
 Super | Venom fireball. Knocks down & seals jumps & backdashes for a duration. | 12/0/4 | 0 | Knockdown
