@@ -25,7 +25,7 @@ Chaaya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | 
 5M | (MID) Fast poke. Whiffs on crouchers. | 9/6/15 | 2/-8 | ½
 3M | (LOW) POWER SLIDE. Low... Ish profile.| 12/9/18 | 1/-17 | ¼ \| knockdown
 2M | (LOW) Lower risk low profile. | 10/4/16 | 2/-8 | ½
-5H | (LOW) Vines stab into the ground. | 6/2(2)2/8 | 2/-2 | ¼ 
+5H | (LOW) Vines stab into the ground. | 6/2(2)2/19 | 1/-2 | ¼ 
 2H | (MID) Mediocre anti-air & launcher | 9/6/18 | 3/-10 | ½ \| launcher
 jL | (HIGH) Fast a2a | 6/4/4 | 0 | 1/4
 j2L | (HIGH) Chaaya fashions themselves into a drill and corkscrews straight down. | 16/until landing | 0 | 1/4
