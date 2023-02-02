@@ -20,7 +20,7 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 -- | -- | -- | -- | --
 5L | (MID) Quick combination knee/axe kick | 3/1,3/21 | 0/-16(-2) | 1/4
 2L | (MID) lil crouching jab. | 5/4/5 | 1/+1 | 1/4
-5M | (MID) Spinning back kick. | 12/6/18 | 3/-11 (+4 w/ breath cancel) | ½
+5M | (MID) Spinning back kick. | 12/6/15 | 3/-8 (+4 w/ breath cancel) | ½
 2M | (LOW) Relatively quick leg sweep. | 9/3/18 | 1/-12 (+0) | ⅓
 3M | (LOW) Tall double hitting leg sweep. | 12/3(3)3/9 | 2/-6 (+2) | ½ \| Knockdown.
 5H | (MID) Rising Knee. | 8/6/6 | 4/+4(+6) | ⅓ \| Mini launcher
