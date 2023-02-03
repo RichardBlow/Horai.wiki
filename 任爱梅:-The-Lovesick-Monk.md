@@ -2,6 +2,26 @@
 
 A child qigong prodigy and daughter of a great Western general, Aimei's life was shattered when Zahak invaded China. In the ensuing battle, her father was killed and her brother gravely wounded. Worse yet, her powerful qi caught Zahak's eye. Whether it be for their protection or as punishment for their failure, the siblings were exiled to a Japanese monastery. There, Aimei nursed her brother back to health & honed her martial and spiritual abilities to their peak, but she also felt increasingly isolated and lonely. She longs to form a deep connection with someone other than her brother, and by golly does she try. Maybe a little too hard. Despite everything, she still does her best to keep a sunny disposition and is generally a bubbly ball of energy and positivity. Now she sets foot back in China at last as she fights to heal her brother, whether he wants her to or not.
 
+Likes-
+
+* Plums!
+* Her brother
+* Girls
+* Boys
+* Braiding hair
+* Climbing to strange and unusual places
+* Scented candles
+* Romance
+* Hand holding
+* Kisses
+* Oh my god, what if we held hands and kissed in the candlelight?! andthenwegotmarriedandheldhandsandtiedredstringtoourpinkiesbutthenwhatifyougotsickandihadtogiveyouwaterandholdyoutightandyou'dpatmyheadandtellmeitsalrightandtheniprayedtotheeightimmortalsandmyhairturnedwhitebutyougotbetterandwelivedhappilyeverafter?
+
+Dislikes-
+ * Long winded stories
+ * Long wispy beards
+ * Snakes.
+ * Fire.
+
 **Art**
 
 The fuck is a weapon? Aimei fights with her hands and feet (especially her feet) using [Changquan](https://en.wikipedia.org/wiki/Changquan). Her movement should convey flexibility & explosive energy. Something that could be fun to play with visually: the 梅 (mei) in Aimei means plum!
