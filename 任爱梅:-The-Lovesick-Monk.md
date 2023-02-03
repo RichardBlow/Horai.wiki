@@ -21,7 +21,7 @@ Dislikes-
  * Long winded stories
  * Long wispy beards
  * Snakes.
- * Fire.
+ * People who come on too thick. Oh god do I come on too thick?!
 
 **Art**
 
