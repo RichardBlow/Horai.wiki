@@ -17,6 +17,7 @@ Likes-
 * Oh my god, what if we held hands and kissed in the candlelight?! andthenwegotmarriedandheldhandsandtiedredstringtoourpinkiesbutthenwhatifyougotsickandihadtogiveyouwaterandholdyoutightandyou'dpatmyheadandtellmeitsalrightandtheniprayedtotheeightimmortalsandmyhairturnedwhitebutyougotbetterandwelivedhappilyeverafter?
 
 Dislikes-
+ * Persimmons
  * Long winded stories
  * Long wispy beards
  * Snakes.
