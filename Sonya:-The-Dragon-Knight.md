@@ -2,6 +2,18 @@
 
 Practiced and controlled. A woman of the Byzantine Orthodox Church. Unbreakable & undefeated in battle. The great hero who sealed away the dread dragon Katla… And a bearer of terrible regret. She sacrificed her right arm and the woman she loved to the edicts of her faith. When she discovered that Katla had escaped, she followed her to Mt. Horai, and fights to rekindle that flame.
 
+Likes-
+ * Zulubia & Honey Fritters
+ * Swimming
+ * Poppies
+ * Jesus
+
+Dislikes-
+ * Octopus
+ * Insincerity
+ * Cowards
+ * Jesus
+
 **Visuals:**
 
 Poise & grace, with an occasional edge of ferocity. Those are the main vibes Sonya's visuals should evoke. Sonya fights with an arming sword reminiscent of a jian. Her left arm is burnt to a crisp, and she uses it and the amulet around her neck to evoke her fire magic. The amulet, of course, was a gift from her former lover, Katla. Perhaps we can draw some visual parallels between robes/vestments and a hanfu? While most of her movements & attacks are flowing and controlled, her fire-enhanced specials are where her recklessness seeps out. Amusingly, her specials are also mechanically where she throws caution to the wind and gambles with a big call-out.
