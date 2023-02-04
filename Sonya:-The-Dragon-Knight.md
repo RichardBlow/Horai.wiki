@@ -6,10 +6,12 @@ Likes-
  * Zulubia & Honey Fritters
  * Swimming
  * Poppies
+ * Passionate people
  * Jesus
 
 Dislikes-
  * Octopus
+ * Cages
  * Insincerity
  * Cowards
  * Jesus
