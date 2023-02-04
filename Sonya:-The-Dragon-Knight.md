@@ -2,10 +2,13 @@
 
 Practiced and controlled. A woman of the Byzantine Orthodox Church. Unbreakable & undefeated in battle. The great hero who sealed away the dread dragon Katla… And a bearer of terrible regret. She sacrificed her right arm and the woman she loved to the edicts of her faith. When she discovered that Katla had escaped, she followed her to Mt. Horai, and fights to rekindle that flame.
 
+
+
 Likes-
- * Zulubia & Honey Fritters
+ * Zulubya & Honey Fritters
  * Swimming
  * Poppies
+ * Bonfires
  * Passionate people
  * Jesus
 
@@ -13,8 +16,8 @@ Dislikes-
  * Octopus
  * Cages
  * Insincerity
- * Cowards
- * Jesus
+ * Derelicts & cowards
+ * """Jesus"""
 
 **Visuals:**
 
