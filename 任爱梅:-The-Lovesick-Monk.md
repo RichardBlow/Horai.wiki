@@ -10,6 +10,7 @@ Likes-
 * Boys
 * Girls who look like boys
 * Boys who look like girls but have the confidence of boys
+* People who take care of cute animals
 * Braiding hair
 * Climbing to strange and unusual places
 * Scented candles
