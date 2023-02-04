@@ -10,7 +10,7 @@ Likes-
 * Boys
 * Girls who look like boys
 * Boys who look like girls but have the confidence of boys
-* People who take care of cute animals
+* Cute animals and people who take care of them.
 * Braiding hair
 * Climbing to strange and unusual places
 * Scented candles
@@ -18,7 +18,7 @@ Likes-
 * Romantic fireplaces
 * Hand holding
 * Kisses
-* Oh my god, what if we held hands and kissed in the candlelight?! andthenwegotmarriedandheldhandsandtiedredstringtoourpinkiesbutthenwhatifyougotsickandihadtogiveyouwaterandholdyoutightandyou'dpatmyheadandtellmeitsalrightandtheniprayedtotheeightimmortalsandmyhairturnedwhitebutyougotbetterandwelivedhappilyeverafter?
+* Oh my god, what if we held hands and kissed in the candlelight?! andthenwegotmarriedandheldhandsandtiedredstringtoourpinkiesandraisedfoxesatourcottagebutthenwhatifyougotsickandihadtogiveyouwaterandholdyoutightandyou'dpatmyheadandtellmeitsalrightandtheniprayedtotheeightimmortalsandmyhairturnedwhitebutyougotbetterandwelivedhappilyeverafter?
 
 Dislikes-
  * Persimmons
