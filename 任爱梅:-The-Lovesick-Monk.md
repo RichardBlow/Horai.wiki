@@ -22,10 +22,12 @@ Likes-
 Dislikes-
  * Persimmons
  * Laziness
+ * Rude & self-absorbed people
  * Long winded stories
  * Long wispy beards
  * People who come on too thick. Oh god do I come on too thick?!
  * Snakes.
+
 **Art**
 
 The fuck is a weapon? Aimei fights with her hands and feet (especially her feet) using [Changquan](https://en.wikipedia.org/wiki/Changquan). Her movement should convey flexibility & explosive energy. Something that could be fun to play with visually: the 梅 (mei) in Aimei means plum!
