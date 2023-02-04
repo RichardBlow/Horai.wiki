@@ -8,6 +8,8 @@ Likes-
 * Her brother
 * Girls
 * Boys
+* Girls who look like boys
+* Boys who look like girls but have the confidence of boys
 * Braiding hair
 * Climbing to strange and unusual places
 * Scented candles
