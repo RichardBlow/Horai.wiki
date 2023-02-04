@@ -2,6 +2,20 @@
 
 A Kurdish acrobat and warrior who fights with the Djinn caged in his chained lantern. A friend of Sonya & Katla from a different time, when things were uncomplicated and pure. My man might be the most well-adjusted fighter here. Just loves doing his thing and showing it off. Out of everyone, he's probably the closest to attending for the sake of showing off his cultivation to the Immortals. Of course, there are a couple tiny asterisks there. He's also attending the tournament because gender affirmation surgery hasn't been invented yet and he bets he can get a nice cock as his wish... And as the man who broke Katla out of her prison, he'd rather she not win and do something rash with her wish.
 
+Likes-
+* The feeling of silk on skin.
+* The laughter of children... And adults.
+* Feeling fabulous.
+* Dazzling feats of acrobatics
+* Zulubya
+* Messing with people
+
+Dislikes-
+* Pomegranates.
+* The unambitious.
+* Wool.
+* Authority.
+
 **Art**
 
 I give three words: male belly dancer. Puffy pants, no shirt, some colorful fabric as a binder. Our boi is _fabulous._ His lantern should probably look something like a simplified version of [this](https://caravanserai.shop/wp-content/uploads/2020/12/L-C11_Persian-Lantern-Copper-Hanging-Oil-Lamp_1-kom.jpg), with a looong iron chain. His movements should feel acrobatic and flashy. 
