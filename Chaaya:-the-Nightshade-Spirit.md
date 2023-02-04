@@ -8,7 +8,7 @@ Likes-
 * The running of deer.
 * The gamboling of monkeys.
 * The smell of fungus reclaiming a log.
-* The rebirth of life after a fire.
+* The first seedlings sprouting after a fire.
 
 Dislikes-
 
