@@ -2,6 +2,20 @@
 
 A yaksha of a river valley destroyed in Zahak's march east, Chaaya now ascends Mt. Horai in search of purpose.
 
+Likes-
+
+* A cool mountain stream.
+* The running of deer.
+* The gamboling of monkeys.
+* The smell of fungus reclaiming a log.
+* The rebirth of life after a fire.
+
+Dislikes-
+
+* The devastation of war.
+* The hunter leaving their kill to rot.
+* The silence after calamity.
+
 **Art**
 
 [Ey its them seeds!](https://cdn.discordapp.com/attachments/1023711539150204994/1038949789536100463/IMG_20221106_145409825_HDR.jpg)
