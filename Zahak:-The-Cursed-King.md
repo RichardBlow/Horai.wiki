@@ -18,7 +18,7 @@ Dislikes-
 
 **Art**
 
-Massive. Imperious. Terrifying. These are the guidestones for Zahak's design, both in appearance and game play. Zahak crushes the life out of his victims with his bare hands, and the two massive black snakes sprouting from his shoulders. [Zahak is huge and heavyset like the dudes in the back here,](https://irandirectory.net/wp-content/uploads/2020/05/anciant-sports-in-iran-1024x1024.jpg) [Now check out this Achaemenid relief. ](https://img.fotocommunity.com/antique-relief-of-the-third-king-of-the-achaemenid-empire-darius-the-great-550486-bce-d2564d35-6f8d-4ba9-be78-f78e7a8289ac.jpg?height=1080)
+Massive. Imperious. Terrifying. These are the guidestones for Zahak's design, both in appearance and game play. Zahak crushes the life out of his victims with his bare hands, and the two massive black snakes sprouting from his shoulders. [Zahak is huge and heavyset like the dudes in the back here,](https://irandirectory.net/wp-content/uploads/2020/05/anciant-sports-in-iran-1024x1024.jpg) [Now check out this Achaemenid relief. ](https://img.fotocommunity.com/antique-relief-of-the-third-king-of-the-achaemenid-empire-darius-the-great-550486-bce-d2564d35-6f8d-4ba9-be78-f78e7a8289ac.jpg?height=1080) ![Now check out this goofi-ass statue!](https://i.imgur.com/Whtrne0.jpeg)
 
 **Sound**
 
