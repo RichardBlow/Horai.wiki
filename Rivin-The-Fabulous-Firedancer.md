@@ -6,12 +6,13 @@ Likes-
 * The feeling of silk on skin.
 * The laughter of children... And adults.
 * Feeling fabulous.
-* Dazzling feats of acrobatics
+* The look of a dazzled crowd
 * Zulubya
-* Messing with people
+* Teasing cuties
 
 Dislikes-
 * Pomegranates.
+* 
 * The unambitious.
 * Wool.
 * Authority.
@@ -46,13 +47,12 @@ jL | (HIGH) Rising backflip kick. | 6/2,2/6 | 0 | ¼
 jM | (HIGH) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
 jH | (HIGH) Diagonal air to ground lantern whip! | 12/3/6 | 2 | ⅓ \| Float
 j6H | (HIGH) Deeper angled diagonal lantern whip. Vacuums on hit. | 14/2/10 | 3 | ¼ Float
-5S(S) (Air OK) | The djinn lobs a cinder up in an arc. Pressing S again freezes it in place. | 10/0/26 | n/a | n/a
-4S (Air OK) | Detonate all cinders. | 12/0/20 | See Detonation | See Detonation
+5S(S) (Air OK) | The djinn lobs a lil fireball up in an arc. Pressing S again launches it at incredible speed at The Victim. | 10/0/26 | 2 | 1
+4S (Air OK) | Rensen? | 12/0/20 | See Detonation | See Detonation
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
 1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. Detonates cinder if done on top of one. | 6/6/24(21) | 1/-20 | 1
-Active Cinder | (MID) Projectile form of cinder. | n/a | 0/?? | ⅓ \| float
 Detonation | (MID) Detonated form of cinder | 0/6/0 | 1/?? | ½ \| Knockdown.
-Super | It’s a Flash Kick. Your only reversal. Cherish it. | 9/9/30 | 4/-23 | ¼ \| Knockdown
+Super | Detonate _every_ cinder. Comes with a hefty chunk of invincibility for good measure. | 9/9/30 | 4/-23 | ¼ \| Knockdown
 
 </div><!--EndFragment-->
 </body>
