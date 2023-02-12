@@ -52,7 +52,7 @@ jH | (HIGH) Diagonal air to ground lantern whip! | 14/4/18 | 2 | ⅓ \| Float
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
 1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. Detonates cinder if done on top of one. | 6/6/21(+3) | 1/-20 | 1
 Detonation | (MID) Detonated form of cinder | 0/6/0 | 2/?? | ½ \| Knockdown.
-Super | Detonate _every_ cinder. Comes with a hefty chunk of invincibility for good measure. | 9/9/30 | 4/-23 | ¼ \| Knockdown
+Super | Teleport to and detonate _every_ cinder. Comes with a hefty chunk of invincibility for good measure. | 9/9/30 | 4/-23 | ¼ \| Knockdown
 
 </div><!--EndFragment-->
 </body>
