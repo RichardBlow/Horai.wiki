@@ -48,7 +48,7 @@ jM | (HIGH) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
 jH | (HIGH) Diagonal air to ground lantern whip! | 12/3/6 | 2 | ⅓ \| Float
 j6H | (HIGH) Deeper angled diagonal lantern whip. Vacuums on hit. | 14/2/10 | 3 | ¼ Float
 4S(S) | The djinn lobs a lil fireball up in an arc. Pressing S again launches it at incredible speed. Active frames denote launch window | 18/30/12 | 4 | 1
-5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and explosively spawn a cinder. active frames denote release window.| 18/24/24 | 3/-6 | 1
+5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and explosively spawn a cinder. active frames denote release window.| 18/24/24 | 4/-8 | 1
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
 1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. Detonates cinder if done on top of one. | 6/6/21(+3) | 1/-20 | 1
 Detonation | (MID) Detonated form of cinder | 0/6/0 | 2/?? | ½ \| Knockdown.
