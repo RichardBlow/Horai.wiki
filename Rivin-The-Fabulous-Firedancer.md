@@ -41,12 +41,12 @@ Khakestar | Description | Startup/Active/Recovery | Attack Lvl/Frame advantage |
 5M | (MID) Looong Lantern Whip! Vulnerable to low profiles. Fear the dead zone | 14/6/20 | 2/-12 | 1
 3M | (LOW) Airborne sweep! | 10/6/12 | 2/-8 | ⅓ \| Knockdown.
 2M | (MID) Lowish profile diagonal lantern whip. Strong anti-air. Keep fearing the dead zone. | 9/9/21 | 2/-18 | 1
-5H | (MID) Lantern DUNK. | 8/6/6 | 3/+2 | ¼
+5H | (MID) Lantern DUNK. | 8/6/6 | 3/+2 | ¼ \| ch ground bounce
 2H | (MID) BIG Upward lantern twirl. | 12/9/15 | 3/-10 | 1 \| Launcher
 jL | (HIGH) Rising backflip kick. | 6/2(2)2/6 | 0 | ¼
-jM | (HIGH) Horizontal airspace covering lantern whip. | 9/6/12 | 1 | ½
-jH | (HIGH) Diagonal air to ground lantern whip! | 12/3/6 | 2 | ⅓ \| Float
-j6H | (HIGH) Deeper angled diagonal lantern whip. Vacuums on hit. | 14/2/10 | 3 | ¼ Float
+jM | (HIGH) Horizontal airspace covering lantern whip. Vacuums on hit. | 9/6/18 | 1 | ½
+j6M | (HIGH) Fiery SP IN | 15/12/9 | 2 | ¼ Float
+jH | (HIGH) Diagonal air to ground lantern whip! | 14/4/18 | 2 | ⅓ \| Float
 4S(S) | The djinn lobs a lil fireball up in an arc. Pressing S again launches it at incredible speed. Active frames denote launch window | 18/30/12 | 4 | 1
 5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and explosively spawn a cinder. active frames denote release window.| 18/24/24 | 4/-8 | 1
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
