@@ -50,7 +50,7 @@ jH | (HIGH) Diagonal air to ground lantern whip! | 14/4/18 | 2 | ⅓ \| Float
 4S(S) | The djinn lobs a lil fireball up in an arc. hitting S at the right time gets us a STRONK fireball. | 24/0/12 | 4/+4 | 1
 5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and explosively spawn a cinder. active frames denote release window.| 18/24/24 | 4/-8 | 1
 6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
-1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. Detonates cinder if done on top of one. | 6/6/21(+3) | 1/-20 | 1
+1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. Detonates cinder if done on top of one. | 12/6/21(+3) | 1/-20 | 1
 Detonation | (MID) Detonated form of cinder | 0/6/0 | 2/?? | ½ \| Knockdown.
 Super | Teleport to and detonate _every_ cinder. Comes with a hefty chunk of invincibility for good measure. | 9/9/30 | 4/-23 | ¼ \| Knockdown
 
