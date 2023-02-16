@@ -39,7 +39,7 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 [2M](https://imgur.com/a/D7vBsnL) | (LOW) Crouching sword swipe. | 12/4/16 | 1/-10 | 1
 [3M](https://imgur.com/a/Z7X4dk8) | (LOW) Very low profile leg sweep | 10/10/12 | 2/-10 | 1/2\|\|Knockdown
 [5H](https://imgur.com/a/n552BGU) | (MID) Forceful downward sword chop. | 8/6/6 | 3/+2 | 1/3
-[6H](https://imgur.com/a/aF5NnSX) | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3,3/6 | 4/+7 | ½ \|\| Launch
+[6H](https://imgur.com/a/aF5NnSX) | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3(6)3/6 | 4/+7 | ½ \|\| Launch
 [2H](https://imgur.com/a/1L4aaTI) | (MID) Rising diagonal sword swipe. | 6/9/18 | 2/-14 | 1\|\|Launch.
 [jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
 [jM](https://imgur.com/a/5LbJnSQ) | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
