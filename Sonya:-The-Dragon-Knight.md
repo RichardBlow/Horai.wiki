@@ -34,7 +34,7 @@ Movelist:
 Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | Pushback(in character lengths) on block \|\|on hit
 -- | -- | -- | -- | --
 5L | (LOW) Quick roundhouse kick aimed at the ankles. Advances slightly | 6/8/4 | 2/+0 | 1/4
-2L | (LOW) Lil crouching light kick.  | 5/2/7 | 1/+1 | 1/4
+2L | (LOW) Lil crouching light kick.  | 5/2/6 | 1/+2 | 1/4
 [5M](https://imgur.com/a/phnbSAz) | (MID) Advancing sword thrust. | 12/6/15 | 2/-9 | 1\|\|1
 [2M](https://imgur.com/a/D7vBsnL) | (LOW) Crouching sword swipe. | 12/4/16 | 1/-10 | 1
 [3M](https://imgur.com/a/Z7X4dk8) | (LOW) Very low profile leg sweep | 10/10/12 | 2/-10 | 1/2\|\|Knockdown
