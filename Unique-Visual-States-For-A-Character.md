@@ -20,20 +20,12 @@ Unique states for a character:
 
 10	Crouch blocking.
 
-11	Pushblocking/parrying? (Not 100% necessary.)
+11	Being struck but not launched.
 
-12	Being struck but not launched.
+12	Being launched.
 
-13	Being launched backwards.
+13	Getting knocked down.
 
-14	Being launched forwards.
+14	Waking up.
 
-15	Being launched into the air.
-
-16	Getting knocked down.
-
-17	Waking up.
-
-18	Tech rolling.
-
-19	Executing an attack (x~18)
+15	Executing an attack (x~18)
