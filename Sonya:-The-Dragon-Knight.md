@@ -42,7 +42,7 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 [jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
 [jM](https://imgur.com/a/5LbJnSQ) | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
 [jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 | 1
-[5S](https://imgur.com/a/BtzBASM) (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
+[5S](https://imgur.com/a/BtzBASM)/26L (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
 [4S](https://imgur.com/a/zfXNau8) | (MID) Explosive fire-laced sword slash. | 9/3/21 | 4/-8 | 2/HKD & Wallbounce
 [6S](https://imgur.com/a/tEWvazf) (Air OK) | (High) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 21/6/9 | 3/-1 | 1/2 \|\| air ground bounce.
 [2S](https://imgur.com/a/ACLZdcb) (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
