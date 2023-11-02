@@ -41,15 +41,15 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 [2H](https://imgur.com/a/1L4aaTI) | (MID) Rising diagonal sword swipe. | 6/9/18 | 2/-14 | 1\|\|Launch.
 [jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
 [jM](https://imgur.com/a/5LbJnSQ) | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
-[jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 15/8/12 | 2 | 1
+[jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 14/8/12 | 2 | 1
 [5S](https://imgur.com/a/BtzBASM) /26L (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
 26M | (mid) BIG fireball. Used for oki. | 24/0/12 | 1 | 1/2
 26H | (mid) Big stationary fireball. Combo filler. | 12/0/24 | 3 | 1/4 & launcher.
-42L | (mid) Explosive fire-laced sword slash. This one's combo filler. | 6/6/14 | 2/HKD and wallbounce.
+42L | (mid) Explosive fire-laced sword slash. This one's combo filler. | 6/6/15 | 3/-7 | 2/HKD and wallbounce.
 [4S](https://imgur.com/a/zfXNau8) /42M | (MID) This one is ch fishing. | 9/3/21 | 4/-8 | 2/HKD & ch wallbounce.
-42H | (HIGH) This one is a cheeky overhead. | 18/9/21 | 2/HKD & ground bounce.
+42H | (HIGH) This one is a cheeky overhead. | 18/3/15 | 4/-2 |2/HKD & ground bounce.
 24L | (MID) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 16/4/6 | 0/-2 | 1/2 & ch groundbounce.
-[6S](https://imgur.com/a/tEWvazf) /24M (Air OK) | (High) This one jails jump-outs and is strong combo filler. | 21/6/9 | 3/-1 | 1/2 \|\| air ground bounce.
+[6S](https://imgur.com/a/tEWvazf) /24M (Air OK) | (High) This one jails jump-outs and is strong combo filler. | 21/6/9 | 1/-1 | 1/2 \|\| air ground bounce.
 24H | (MID) This one is a pressure reset. | 16/4/6 | 2/+2 | 1/2 & groundbounce.
 [2S](https://imgur.com/a/ACLZdcb) (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
 Super | (MID) BIG fireball. Can potentially re-use 5S animation. | 11/0/0 | 2/+12 | .5/HKD
