@@ -39,9 +39,9 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 [5H](https://imgur.com/a/n552BGU) | (MID) Forceful downward sword chop. | 8/6/6 | 3/+2 | 1/3
 [6H](https://imgur.com/a/aF5NnSX) | (MID) Two forceful, fire-laced sword slashes. Slow, but advancing and powerful. | 24/3(9)3/6 | 4/+7 | ½ \|\| Launch
 [2H](https://imgur.com/a/1L4aaTI) | (MID) Rising diagonal sword swipe. | 6/9/18 | 2/-14 | 1\|\|Launch.
-[jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 5/3/6 | 0 | 1/2
+[jL](https://imgur.com/a/EU6xcmd) | (HIGH) fast vertical kick. | 4/2/6 | 0 | 1/2
 [jM](https://imgur.com/a/5LbJnSQ) | (High) Long horizontal sword swipe | 8/8/10 | 1 | 1
-[jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 14/8/12 | 2 | 1
+[jH](https://imgur.com/a/PafGBzO) | (HIGH) Wide downward facing sword slash. See Mai Natsume jC. | 14/8/8 | 3 | 1
 [5S](https://imgur.com/a/BtzBASM) /26L (Air OK) | (Mid) Fireball! Freezes air momentum | 12/0/24 | 0 | 2
 26M | (mid) BIG fireball. Used for oki. | 24/0/12 | 1 | 1/2
 26H | (mid) Big stationary fireball. Combo filler. | 12/0/24 | 3 | 1/4 & launcher.
