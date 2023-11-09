@@ -46,9 +46,9 @@ Sonya | Description | Startup/Active/Recovery | Attack Level/Frame advantage | P
 26M | (mid) BIG fireball. Used for oki. | 24/0/12 | 1 | 1/2
 26H | (mid) Big stationary fireball. Combo filler. | 12/0/24 | 3 | 1/4 & launcher.
 42L | (mid) Explosive fire-laced sword slash. This one's for whiff punishing. | 9/6/15 | 3/-7 | 2/HKD and wallbounce.
-[4S](https://imgur.com/a/zfXNau8) /42M | (MID) This one advances, making it better for whiff punishing. | 9/6/21 | 4/-11 | 1.5/HKD & ch wallbounce.
+[4S](https://imgur.com/a/zfXNau8) /42M | (MID) This one advances, making it better for whiff punishing. | 9/6/21 | 4/-11 | 1/HKD & ch wallbounce.
 42H | (HIGH) This one is a cheeky overhead. | 18/3/15 | 4/-2 |2/HKD & wallbounce.
-24L | (MID) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 12/3/9 | 0/-4 | 1/2. kd & ch groundbounce.
+24L | (MID) Flying flip kick in an arc reminiscent of a comet. Good for jailing jump-outs. | 12/6/9 | 0/-4 | 1/2. kd & ch groundbounce.
 [6S](https://imgur.com/a/tEWvazf) /24M (Air OK) | (High) This one jails jump-outs and is strong combo filler. | 21/3/9 | 1/-2 | 1/2 \|\| air ground bounce.
 24H | (MID) This one is a pressure reset. | 15/3/9 | 3/+2 | 1/2 & groundbounce.
 [2S](https://imgur.com/a/ACLZdcb) (Air OK) | (Mid) Wings of fire send Sonya skyward. Her DP. | 9/6/32 | 3/-24 | 1/HKD
