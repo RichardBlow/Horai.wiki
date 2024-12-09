@@ -57,9 +57,13 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 jL | (HIGH) Rising Butterfly Kick | 6/6/12 | 1 | ⅓ smol launch
 jM | (HIGH) Split kick! | 10/6/8 | 1/-2 | ½
 jH | (HIGH) DIVE KICK. Freezes air momentum | 18/Until Landing/6 | 0 | ¼ air groundbounce
-5S (Hold OK) | Deep Breath… Gives point of armor if completed. You can feather it to make the recovery of *anything* 10 frames. | 30/0/10 | n/a | N/A
+5S (Hold OK) | Deep Breath… This one raises her Guts. You can feather it to make the recovery of *anything* 10 frames. | 30/0/10 | n/a | N/A
+5S! (Hold OK) | Deep Breath… This one gives her a free CH. You can feather it to make the recovery of *anything* 10 frames. | 30/0/10 | n/a | N/A
+5EX (Hold OK) | Deep Breath, 2 for one special! | 30/0/10 | n/a | N/A
 4S (Air OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
+4S! (Air OK?!) | (THROW) Command Throw. This one advances to catch backdashes. | 18/6/20 | n/a | Wallbounce
+4EX (Air OK?!) | (THROW) Command Throw. But it's ARMORED?! Bruh | 12/4/20  | n/a | Wallbounce
 2S (S) | Low-ish profile command Dash. Jump cancellable. Inputting S again performs a butterfly kick. | 0/0/40 / 6/6/12 | 4/-2 | 2 \| ch wallbounce
-6S (AIR OK!!) | (MID) Rising corkscrew kick. | 9/9/30 | 3/-24 | ½ \| launch/KD
+6S (AIR OK!!) | (MID) Rising corkscrew kick. Her DP | 9/9/30 | 3/-24 | ½ \| launch/KD
 Super | (MID) Time stop! | 9/1/30 | 1 | n/a
 
