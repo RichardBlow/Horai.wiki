@@ -40,11 +40,20 @@ Zahak | Description | startup/active/recovery | Attack Level/Frame advantage | p
 jL | (High) Air snakey bite! | 6/3/8 | 1 | ¼
 jM | (High) Big body splash. | 15/6/9 | 2 | ½
 jH | (High) Ganon STOMP. Freezes air momentum. | 18/6/3 | 3 | 0 \| air ground bounce
-5S | (MID) Zahak lunges forward and breathes a cloud of venom. | 12/18/3 | 4/-5~-2 | ¼ \| stagger
-6S | (MID) Advancing, armored lariat. | 18/6/18  | 3/-10 | 1/4 \| kd & ch wallbounce. 
-3S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. Hold the S button to extend the duration of the cloud. | 21/6/6 OR 30/6/6 | 0/-4 | ½
+5S | (MID) Zahak lunges forward and breathes a cloud of venom. | 12/18/3 | 4/-5~-2 | ¼ 
+5S! | (MID) Zahak lunges forward and breathes a cloud of venom. Slow but cartoon plus | 24/9/3 | 4/+7!!| ¼ \| stagger
+6S | (MID) Advancing lariat. | 12/6/12  | 3/-6 | 1/3 \| kd & ch wallbounce. 
+6S! | (MID) Advancing, armored lariat. | 18/6/18  | 3/-10 | 1/4 \| kd & wallbounce.
+6EX | (MID) Advancing, invuln lariat. | 12/6/18  | 3/-10 | 1/4 \| kd.
+j5S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & performs an overhead attack. | 21/6/6 | 0/-4 | ½
+j5S! | (HIGH) Slower mist! | 30/6/6 | 0/-4 | ½
+j5EX | (HIGH) Oh god he's moving and grooving. That or he slightly heals himself. | 18/6/6 | 0/-4 | ½
 2S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/3/18 | 1/-11 | ½ \| air ground bounce.
+2S! | (THROW/HIGH) Zahak jumpscare. (horizontal rather than vertical) | THROW- 12/12/0 LAND- 0/3/18 | 1/-11 | ½ \| air ground bounce.
+2EX | (THROW/HIGH) Oh god actually Zahak jumpscare!| THROW- 6/12/0 LAND- 0/3/12 | 4/+1 | ½ \| KD.
 4S | (THROW) Zahak's snakes lift their victim by the throat while Zahak goes to town with his fists & a finishing headbutt. | 4/4/24 (whiff) | lmao | Hard knockdown
+4S! | (THROW) My dude is ADVANCING. | 8/4/24 (whiff) | lmao | Hard knockdown
+4EX | (THROW) Bro but why does it combo? | 4/4/24 (whiff) | lmao | Groundbounce?
 Super | Venom fireball. Knocks down & seals jumps & backdashes for a duration. | 12/0/4 | 0 | Knockdown
 
 </div><!--EndFragment-->
