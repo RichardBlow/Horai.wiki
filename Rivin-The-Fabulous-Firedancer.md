@@ -56,7 +56,9 @@ jH | (HIGH) Diagonal air to ground lantern whip! | 14/4/18 | 2 | ⅓ \| Float
 6S (Air OK) | Turn to smoke & teleport to the Djinn. | 15/0/9 | n/a | n/a
 6S! (Air OK) | Stay in place! | 15/0/9 | n/a | n/a
 6EX (Air OK) | Rivin jumpscares behind u | 15/0/6 | n/a | n/a
-1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. | 12/6/21(+3) | 1/-20 | 1
+1/2/3S (Air OK) | Explosively sail forward, backwards, or straight up as the Djinn explosively caber tosses you. | 12/6/21(+3) | 1/-20 | 1
+1/2/3S! (Air OK) | Shallower angles! | 12/6/21(+3) | 1/-20 | 1
+1/2/3EX (Air OK) | Oh word it's armored now? | 12/6/21(+3) | 1/-20 | 1
 Detonation | When the Djinn whap you| 0/6/0 | 2/?? | ½ \| Knockdown.
 Super | Teleport to and detonate _every_ cinder. Comes with a hefty chunk of invincibility for good measure. | 9/9/30 | 4/-23 | ¼ \| Knockdown
 
