@@ -63,8 +63,8 @@ jH | (HIGH) DIVE KICK. Freezes air momentum | 18/Until Landing/6 | 0 | ¼ air gr
 4S (Air OK?!) | (THROW) Command Throw. Aimi snares her victim by the neck w/ her legs and uses the power of centrifugal force to yeet them across the room | 12/4/20 | n/a | Wallbounce
 4S! (Air OK?!) | (THROW) Command Throw. This one advances to catch backdashes. | 18/6/20 | n/a | Wallbounce
 4EX (Air OK?!) | (THROW) Command Throw. But it's ARMORED?! Bruh | 12/4/20  | n/a | Wallbounce
-2S (S) | Low-ish profile command Dash. Jump cancellable. Inputting S again performs a butterfly kick. | 0/0/40 / 6/6/12 | 4/-2 | 2 \| ch wallbounce
-2S! (S) | Low-ish profile command Dash. Jump cancellable. Inputting S again performs a low profile sweep.  | 0/0/40 / 6/6/12 | 4/-2 | 2 \| HKD.
+2S (S) | Low-ish profile command Dash. Jump cancellable. Inputting S again performs a low profile sweep. | 0/0/40 / 6/6/12 | 4/-2 | 2 \| KD
+2S! (S) | Low-ish profile command Dash. Jump cancellable. Inputting S again performs a butterfly kick. | 0/0/40 / 6/6/12 | 4/-2 | 2 \| ch wallbounce
 2EX | LOW profile command Dash. Jump cancellable. | 0/0/20 | na | nah
 6S (AIR OK!!) | (MID) Rising corkscrew kick. Her DP | 9/9/30 | 3/-24 | ½ \| launch/KD
 Super | (MID) Time stop! | 9/1/30 | 1 | n/a
