@@ -49,7 +49,7 @@ j5S | (HIGH) Zahak dissolves into an invincible cloud of mist, then reforms & pe
 j5S! | (HIGH) Slower mist! | 30/6/6 | 0/-4 | ½
 j5EX | (HIGH) Oh god he's moving and grooving. That or he slightly heals himself. | 18/6/6 | 0/-4 | ½
 2S | (THROW/HIGH) Anti-air command grab that sees Zahak leap forward, arm out to catch and choke slam a bitch. | THROW-6/12/0 LAND- 0/3/18 | 1/-11 | ½ \| air ground bounce.
-2S! | (THROW/HIGH) Zahak jumpscare. (horizontal rather than vertical) | THROW- 12/12/0 LAND- 0/3/18 | 1/-11 | ½ \| air ground bounce.
+2S! | (THROW/HIGH) Zahak jumpscare. (horizontal rather than vertical) | THROW- 12/12/0 LAND- 0/3/18 | 1/-11 | ½ \| kd & air ground bounce.
 2EX | (THROW/HIGH) Oh god actually Zahak jumpscare!| THROW- 6/12/0 LAND- 0/3/12 | 4/+1 | ½ \| KD.
 4S | (THROW) Zahak's snakes lift their victim by the throat while Zahak goes to town with his fists & a finishing headbutt. | 4/4/24 (whiff) | lmao | Hard knockdown
 4S! | (THROW) My dude is ADVANCING. | 8/4/24 (whiff) | lmao | Hard knockdown
