@@ -27,7 +27,7 @@ I give three words: male belly dancer. Puffy pants, no shirt, some colorful fabr
 
 Flashy, Acrobatic, and joyful. Rivin dances effortlessly across the battlefield, keeping his opponent at bay and dominating neutral with his gigantic lantern whips, command leap, & cinder traps. He's at his happiest when he and his opponents are at opposite sides of the stage. Unfortunately, his unparalleled range and impressive mobility come at the cost of defense and durability. Rivin players will need to stay sharp and keep their opponent at lantern's reach to see success.
 
-**Cinders:** Some of Rivin's specials leave behind cinders, little traps that just sit there doing nothing until Rivin strikes them with his normals or detonates them using other specials. When struck, cinders turn into projectiles that fly in a straight line based on the angle of the attack, and can ricochet off of the floor.
+**Djinn:** Some of Rivin's specials leave the Djinn behind. When struck, he flies off in a straight line based on the angle of the attack, and can ricochet off of the floor.
 
 Movelist.
 
@@ -48,10 +48,16 @@ jM | (HIGH) Horizontal airspace covering lantern whip. Vacuums on hit. | 9/6/18 
 j6M | (HIGH) Fiery SP IN | 15/12/9 | 2 | ¼ Float
 jH | (HIGH) Diagonal air to ground lantern whip! | 14/4/18 | 2 | ⅓ \| Float
 4S(S) | The djinn lobs a lil fireball up in an arc. hitting S at the right time gets us a STRONK fireball. | 24/0/12 | 4/+4 | 1
-5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and explosively spawn a cinder. active frames denote release window.| 18/24/24 | 4/-8 | 1
-6S (Hold & Air OK) | Turn to smoke & teleport to the newest cinder, consuming it in the process… Or stay where you are & create one. | 15/0/9 | n/a | n/a
-1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. Detonates cinder if done on top of one. | 12/6/21(+3) | 1/-20 | 1
-Detonation | (MID) Detonated form of cinder | 0/6/0 | 2/?? | ½ \| Knockdown.
+4S(S)! | Different angle! | 24/0/12 | 4/+4 | 1
+4EX (S) | Both! | 24/0/12 | 4/+4 | 1
+5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and leave the Djinn behind. active frames denote release window.| 18/24/24 | 4/-8 | 1
+5S! | A feint?!| 18/0/12 | 4/-8 | 1
+5EX (Hold OK) | Combos galore | 18/24/12 | 4/-8 | 1\| BIG Launch!
+6S (Air OK) | Turn to smoke & teleport to the Djinn. | 15/0/9 | n/a | n/a
+6S! (Air OK) | Stay in place! | 15/0/9 | n/a | n/a
+6EX (Air OK) | Rivin jumpscares behind u | 15/0/6 | n/a | n/a
+1/2/3S (Air OK) | Explosively spawn a cinder & sail either forward, backwards, or straight up. | 12/6/21(+3) | 1/-20 | 1
+Detonation | When the Djinn whap you| 0/6/0 | 2/?? | ½ \| Knockdown.
 Super | Teleport to and detonate _every_ cinder. Comes with a hefty chunk of invincibility for good measure. | 9/9/30 | 4/-23 | ¼ \| Knockdown
 
 </div><!--EndFragment-->
