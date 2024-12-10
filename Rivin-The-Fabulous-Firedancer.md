@@ -50,8 +50,8 @@ jH | (HIGH) Diagonal air to ground lantern whip! | 14/4/18 | 2 | ⅓ \| Float
 4S(S) | The djinn lobs a lil fireball up in an arc. hitting S at the right time gets us a STRONK fireball. | 24/0/12 | 4/+4 | 1
 4S(S)! | Different angle! | 24/0/12 | 4/+4 | 1
 4EX (S) | Both! | 24/0/12 | 4/+4 | 1
-5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and leave the Djinn behind. active frames denote release window.| 12/24/24 | 4/-8 | 1
-5S! | A feint?!| 12/0/12 | 4/-8 | 1
+5S (Hold OK) | Send the chain out up to fullscreen. When you release the button, whip the chain back and leave the Djinn behind. active frames denote release window.| 12/24/24 | 4/-8 | 1 \| KD
+5S! | A feint?!| 12/0/12 | lol | lmao
 5EX (Hold OK) | Combos galore | 12/24/12 | 4/-8 | 1\| BIG Launch!
 6S (Air OK) | Turn to smoke & teleport to the Djinn. | 15/0/9 | n/a | n/a
 6S! (Air OK) | Stay in place! | 15/0/9 | n/a | n/a
