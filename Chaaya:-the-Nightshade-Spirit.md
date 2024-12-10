@@ -49,6 +49,8 @@ jH | (HIGH) Circular vine lash. Hits all around Chaaya. | 18/2(2)2(2)2/6 | 1 | �
 6S!- Nightshade Berry (Air OK) | Different arc. | 12/0/21 | 0 | ⅓
 6EX- Nightshade Berry (Air OK) | Both at once! | 12/0/21 | 0 | ⅓
 5S- New Life (Air OK) | Causes seeds to explosively sprout into a tree. The tree can later be clung to… | 15/0/12 | 4/~+4 | ⅓, knockdown.
+5S!- New Life (Air OK) | Tree spawns higher| 15/0/12 | 4/~+4 | ⅓, knockdown.
+5EX- New Life (Air OK) | Bro that is too fast| 9/0/12 | 4/~+4 | ⅓, knockdown.
 Cling | Performed by entering a tree’s canopy. Chaaya clings motionlessly to the tree until they let go. Letting go destroys the tree. | lol | lmao |  
 Direction+S- Launch (Cling Only) | (HIGH) Chaaya lunges in target direction. Reuse jM animation. If no direction is specified, they lunge in the direction of the nearest tree. Jump & attack cancellable at any point. If the button is held down, Chaaya will not cling to trees. | 10/12/14 | 1 | ½
 22- Release | Allows Chaaya to fall from a tree without performing an attack. | 4/0/0 |   |  
