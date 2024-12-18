@@ -48,12 +48,12 @@ Aimi Ren | Description | Frame data | Attack lvl/frame advantage | Pushback
 5L | (MID) Quick combination knee/axe kick | 3/1,3/21 | 0/-16(-2) | 1/4
 2L | (MID) lil crouching jab. | 5/4/5 | 1/+1 | 1/4
 5M | (MID) Spinning back kick. | 12/6/15 | 3/-8 (+4 w/ breath cancel) | ½
-2M | (LOW) Relatively quick leg sweep. | 9/3/18 | 1/-12 (+0) | ⅓
+2M | (LOW) Relatively quick leg sweep. | 9/3/21 | 2/-12 (+2) | ⅓
 3M | (LOW) Tall double hitting leg sweep. | 10/6,4/16 | 1/-10 (+0) | ½ \| Knockdown.
 5H | (MID) Rising Knee. | 8/6/6 | 4/+4(+6) | ⅓ \| Mini launcher
-6H | (MID) ASS ATTACK. Low & Throw crush. | 18/3/9 | 3/+2(+4) | ½ \| ch wallbounce
+6H | (MID) ASS ATTACK. Low & Throw crush. | 21/3/9 | 3/+2(+4) | ½ \| ch wallbounce
 6HH | (MID) Tornado kick off the ass attack! | 8/2/10 | 0/-4(-2) | ½\| Wallbounce
-2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/12 | 1/-10(+0) | ⅓\| Launcher
+2H | (MID) Cartwheel kick. Stronk anti-air. Airborne. | 8/8/16 | 2/-12(+2) | ⅓\| Launcher
 jL | (HIGH) Rising Butterfly Kick | 6/6/12 | 1 | ⅓ smol launch
 jM | (HIGH) Split kick! | 10/6/8 | 1/-2 | ½
 jH | (HIGH) DIVE KICK. Freezes air momentum | 18/Until Landing/6 | 0 | ¼ air groundbounce
